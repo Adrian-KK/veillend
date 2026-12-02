@@ -1,0 +1,3842 @@
+{
+  "chainId": 11155111,
+  "ghostGate": "0xAeADcf0A777aF8f58A05C41113ef352e31f9748e",
+  "oldPools": {
+    "m0": "0x1A4B683c7bE8138fD12fFEbBB32B9e8b9b5A7a34",
+    "m1": "0xe0788Ff337A8e0EbA2F567a55AEf74D5A21FbeEf"
+  },
+  "newPools": {
+    "m0": "0xc07b496f7bF06C0E179cd7bD02163756ac9E2636",
+    "m1": "0xa478641aBb087b0fC46fEA2CaCe19d3Cbe965A3B"
+  },
+  "tokens": {
+    "cWeth": "0x9e72244B0D7976740C616D46c17B86E4C3E48E6c",
+    "cUsdc": "0xce793198Cc9Cb46D60EFd2c899Ff6c1aaD270103"
+  },
+  "priceFeed": "0x50344D5f5530E38403858f71E33dd64C7356a629",
+  "rateEpochs": {
+    "m0": "0x7EF866826c414b7eFf4C132D2AbB508E95cD0dF1",
+    "m1": "0x0c7E8eA1C1d6e0c479fbe8f77340c61FCF05ad29"
+  },
+  "deploymentTransactions": {
+    "m0": "0x0c4a2490a804830670e2063e4547cdff2340dfaa6dc3d20cc80463304e39aa52",
+    "m1": "0xc6182eedaadca8fcac19df663d40fe39da4e9acb6f5d441dff3b9f82f7c3c7b8",
+    "ghostGate": "0xe8c066a7cdcf698e6129bef31499535bd0cf008409f5d37ed379f51199fde0da"
+  },
+  "deploymentBlocks": {
+    "m0": 12258869,
+    "m1": 12258870,
+    "ghostGate": 12258872
+  },
+  "migration": {
+    "units": "6-decimal wrapper base units",
+    "preflightBlock": 12258861,
+    "initial": {
+      "block": 12258875,
+      "old": [
+        [
+          "5000",
+          "2000000",
+          "19472600"
+        ],
+        [
+          "2000000",
+          "479",
+          "5000"
+        ]
+      ],
+      "next": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "wallet": [
+        "0",
+        "479"
+      ]
+    },
+    "derivedOldCash": {
+      "m0": "17472600",
+      "m1": "4521"
+    },
+    "m0": {
+      "steps": [
+        {
+          "stage": "first liquidity withdrawal",
+          "amount": "19472600",
+          "tx": "0x86877f11a52da9da7ca198a600adcff3220d7f4717b7dc3af0b492262323cef5",
+          "block": 12258879,
+          "gas": "1537072",
+          "status": 1,
+          "after": {
+            "block": 12258879,
+            "old": [
+              [
+                "5000",
+                "2000000",
+                "2000000"
+              ],
+              [
+                "2000000",
+                "479",
+                "5000"
+              ]
+            ],
+            "next": [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "wallet": [
+              "17472600",
+              "479"
+            ]
+          },
+          "verification": {
+            "requested": "19472600",
+            "cashBefore": "17472600",
+            "actual": "17472600",
+            "cumulativeWithdrawals": "17472600",
+            "remainingLiquidity": "2000000"
+          }
+        },
+        {
+          "stage": "authorize repayment",
+          "tx": "0x9bf1278243fae97ada838aaf58ba511cb5b5834c573b81bd62755d271aa90341",
+          "block": 12258881,
+          "gas": "30481",
+          "status": 1
+        },
+        {
+          "stage": "repay old debt",
+          "amount": "17472600",
+          "tx": "0x1c1fbaa28b437b8f70aaf95ef343bedcdd52856e7d89d0cc19aa44e9d255d5c1",
+          "block": 12258884,
+          "gas": "2145665",
+          "status": 1,
+          "after": {
+            "block": 12258884,
+            "old": [
+              [
+                "5000",
+                "0",
+                "2000000"
+              ],
+              [
+                "2000000",
+                "479",
+                "5000"
+              ]
+            ],
+            "next": [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "wallet": [
+              "15045000",
+              "479"
+            ]
+          },
+          "verification": {
+            "requested": "17472600",
+            "actual": "2427600",
+            "interest": "427600"
+          }
+        },
+        {
+          "stage": "second liquidity withdrawal",
+          "amount": "2000000",
+          "tx": "0xcef08e382b00340fb0c4bff71a84f5587aa0fdf77607b68ffd0fee1be175478f",
+          "block": 12258888,
+          "gas": "1537072",
+          "status": 1,
+          "after": {
+            "block": 12258888,
+            "old": [
+              [
+                "5000",
+                "0",
+                "0"
+              ],
+              [
+                "2000000",
+                "479",
+                "5000"
+              ]
+            ],
+            "next": [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "wallet": [
+              "17045000",
+              "479"
+            ]
+          },
+          "verification": {
+            "requested": "2000000",
+            "cashBefore": "2427600",
+            "actual": "2000000",
+            "cumulativeWithdrawals": "19472600",
+            "remainingLiquidity": "0",
+            "interestLeftInOldPool": "427600"
+          }
+        },
+        {
+          "stage": "withdraw old collateral",
+          "amount": "5000",
+          "tx": "0x5893275e6615c2addb0dfb05f7e307db2732524fb243b0586d409b35c68054c9",
+          "block": 12258892,
+          "gas": "2248384",
+          "status": 1,
+          "after": {
+            "block": 12258892,
+            "old": [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "2000000",
+                "479",
+                "5000"
+              ]
+            ],
+            "next": [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "wallet": [
+              "17045000",
+              "5479"
+            ]
+          },
+          "verification": {
+            "withdrawnCollateral": "5000"
+          }
+        },
+        {
+          "stage": "authorize new liquidity",
+          "tx": "0x1a1a6660d128e552b66314c3f0b6de76be019ba6bd35671a8817cf5f3dfc6a6d",
+          "block": 12258894,
+          "gas": "128401",
+          "status": 1
+        },
+        {
+          "stage": "deposit new liquidity",
+          "amount": "17045000",
+          "tx": "0x1b5652ae80c87051c3f45d72110544e83e1ed61465203d297c5ecd694d08d2c2",
+          "block": 12258896,
+          "gas": "2055633",
+          "status": 1,
+          "after": {
+            "block": 12258896,
+            "old": [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "2000000",
+                "479",
+                "5000"
+              ]
+            ],
+            "next": [
+              [
+                "0",
+                "0",
+                "17045000"
+              ],
+              [
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "wallet": [
+              "0",
+              "5479"
+            ]
+          },
+          "verification": {
+            "depositedLiquidity": "17045000"
+          }
+        },
+        {
+          "stage": "authorize new collateral",
+          "tx": "0x8d07f8d57b314b629c7a8a35ebb54d24840915be2688f09834a57911feb2a96b",
+          "block": 12258904,
+          "gas": "128401",
+          "status": 1
+        },
+        {
+          "stage": "deposit new collateral",
+          "amount": "5000",
+          "tx": "0x4a60ce522be1260fb11dc505546ac73ef297646cb2ebb216a20c61356b3ceb39",
+          "block": 12258906,
+          "gas": "1576911",
+          "status": 1,
+          "after": {
+            "block": 12258906,
+            "old": [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "2000000",
+                "479",
+                "5000"
+              ]
+            ],
+            "next": [
+              [
+                "5000",
+                "0",
+                "17045000"
+              ],
+              [
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "wallet": [
+              "0",
+              "479"
+            ]
+          },
+          "verification": {
+            "depositedCollateral": "5000"
+          }
+        },
+        {
+          "stage": "borrow original principal",
+          "amount": "2000000",
+          "tx": "0x14cf18f75c87da20d6e97941cf464c61afce848753c9980ebbe7d800e2b2a43a",
+          "block": 12258911,
+          "gas": "2031732",
+          "status": 1,
+          "after": {
+            "block": 12258911,
+            "old": [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "2000000",
+                "479",
+                "5000"
+              ]
+            ],
+            "next": [
+              [
+                "5000",
+                "2000000",
+                "17045000"
+              ],
+              [
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "wallet": [
+              "2000000",
+              "479"
+            ]
+          },
+          "verification": {
+            "borrowed": "2000000"
+          }
+        }
+      ],
+      "summary": {
+        "oldBefore": {
+          "collateral": "5000",
+          "debt": "2000000",
+          "liquidity": "19472600"
+        },
+        "oldAfter": {
+          "collateral": "0",
+          "debt": "0",
+          "liquidity": "0"
+        },
+        "newAfter": {
+          "collateral": "5000",
+          "debt": "2000000",
+          "liquidity": "17045000"
+        },
+        "initialCash": "17472600",
+        "withdrawalTotal": "19472600",
+        "repayment": "2427600",
+        "interestLeftInOldPool": "427600"
+      }
+    },
+    "m1": {
+      "steps": [
+        {
+          "stage": "first liquidity withdrawal",
+          "amount": "5000",
+          "tx": "0xb2deaeb36851f9d436a5f8e14d484a43c9c78fedb72021e25237c20b825bb126",
+          "block": 12258915,
+          "gas": "1537094",
+          "status": 1,
+          "after": {
+            "block": 12258915,
+            "old": [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "2000000",
+                "479",
+                "479"
+              ]
+            ],
+            "next": [
+              [
+                "5000",
+                "2000000",
+                "17045000"
+              ],
+              [
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "wallet": [
+              "2000000",
+              "5000"
+            ]
+          },
+          "verification": {
+            "requested": "5000",
+            "cashBefore": "4521",
+            "actual": "4521",
+            "cumulativeWithdrawals": "4521",
+            "remainingLiquidity": "479"
+          }
+        },
+        {
+          "stage": "authorize repayment",
+          "tx": "0x1073426d1946d873902fa63260ddef8f8b9d89fa4ba2c3fe1106bbcb2e08422c",
+          "block": 12258917,
+          "gas": "30481",
+          "status": 1
+        },
+        {
+          "stage": "repay old debt",
+          "amount": "5000",
+          "tx": "0x7de9788e9cd30169856a35d63232d56e830604190f6ea1269ec8c0836e331989",
+          "block": 12258920,
+          "gas": "2145663",
+          "status": 1,
+          "after": {
+            "block": 12258920,
+            "old": [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "2000000",
+                "0",
+                "479"
+              ]
+            ],
+            "next": [
+              [
+                "5000",
+                "2000000",
+                "17045000"
+              ],
+              [
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "wallet": [
+              "2000000",
+              "4464"
+            ]
+          },
+          "verification": {
+            "requested": "5000",
+            "actual": "536",
+            "interest": "57"
+          }
+        },
+        {
+          "stage": "second liquidity withdrawal",
+          "amount": "479",
+          "tx": "0xdf0dc3faa0913e9f973a37ebe86fd7bec873b658bc263f82417900dedb858798",
+          "block": 12258923,
+          "gas": "1537042",
+          "status": 1,
+          "after": {
+            "block": 12258923,
+            "old": [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "2000000",
+                "0",
+                "0"
+              ]
+            ],
+            "next": [
+              [
+                "5000",
+                "2000000",
+                "17045000"
+              ],
+              [
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "wallet": [
+              "2000000",
+              "4943"
+            ]
+          },
+          "verification": {
+            "requested": "479",
+            "cashBefore": "536",
+            "actual": "479",
+            "cumulativeWithdrawals": "5000",
+            "remainingLiquidity": "0",
+            "interestLeftInOldPool": "57"
+          }
+        },
+        {
+          "stage": "withdraw old collateral",
+          "amount": "2000000",
+          "tx": "0x1cf0f317bde47f14f6dcd262820babde87cb0127c0aa24adcbbf5411ebf6aa9e",
+          "block": 12258927,
+          "gas": "2149458",
+          "status": 1,
+          "after": {
+            "block": 12258927,
+            "old": [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "next": [
+              [
+                "5000",
+                "2000000",
+                "17045000"
+              ],
+              [
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "wallet": [
+              "4000000",
+              "4943"
+            ]
+          },
+          "verification": {
+            "withdrawnCollateral": "2000000"
+          }
+        },
+        {
+          "stage": "authorize new liquidity",
+          "tx": "0x9da03736a1239417a356e0d14eae040e12a01ca67dce05ee86266e59948d6ce3",
+          "block": 12258928,
+          "gas": "128401",
+          "status": 1
+        },
+        {
+          "stage": "deposit new liquidity",
+          "amount": "4943",
+          "tx": "0xd96a8ac977e996cfcb8291a9ae8c07e7ee86b81154dd60479ef4bfbd5269320b",
+          "block": 12258931,
+          "gas": "2055645",
+          "status": 1,
+          "after": {
+            "block": 12258931,
+            "old": [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "next": [
+              [
+                "5000",
+                "2000000",
+                "17045000"
+              ],
+              [
+                "0",
+                "0",
+                "4943"
+              ]
+            ],
+            "wallet": [
+              "4000000",
+              "0"
+            ]
+          },
+          "verification": {
+            "depositedLiquidity": "4943"
+          }
+        },
+        {
+          "stage": "authorize new collateral",
+          "tx": "0x49dbc0751e1214ad01aaa1a48d7a9053b7619fbf5b9f7510de46d524d843813c",
+          "block": 12258933,
+          "gas": "128401",
+          "status": 1
+        },
+        {
+          "stage": "deposit new collateral",
+          "amount": "2000000",
+          "tx": "0x75f929c596a5ea97bbe3cea70be4cf257d45e1b6e019b3d4d6b159191051910a",
+          "block": 12258936,
+          "gas": "1576927",
+          "status": 1,
+          "after": {
+            "block": 12258936,
+            "old": [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "next": [
+              [
+                "5000",
+                "2000000",
+                "17045000"
+              ],
+              [
+                "2000000",
+                "0",
+                "4943"
+              ]
+            ],
+            "wallet": [
+              "2000000",
+              "0"
+            ]
+          },
+          "verification": {
+            "depositedCollateral": "2000000"
+          }
+        },
+        {
+          "stage": "borrow original principal",
+          "amount": "479",
+          "tx": "0x236cd4471f59aa7ab1b9797fcad381107e876c501a0d4e90c1240dcac6e85232",
+          "block": 12258940,
+          "gas": "2001684",
+          "status": 1,
+          "after": {
+            "block": 12258940,
+            "old": [
+              [
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "0",
+                "0",
+                "0"
+              ]
+            ],
+            "next": [
+              [
+                "5000",
+                "2000000",
+                "17045000"
+              ],
+              [
+                "2000000",
+                "479",
+                "4943"
+              ]
+            ],
+            "wallet": [
+              "2000000",
+              "479"
+            ]
+          },
+          "verification": {
+            "borrowed": "479"
+          }
+        }
+      ],
+      "summary": {
+        "oldBefore": {
+          "collateral": "2000000",
+          "debt": "479",
+          "liquidity": "5000"
+        },
+        "oldAfter": {
+          "collateral": "0",
+          "debt": "0",
+          "liquidity": "0"
+        },
+        "newAfter": {
+          "collateral": "2000000",
+          "debt": "479",
+          "liquidity": "4943"
+        },
+        "initialCash": "4521",
+        "withdrawalTotal": "5000",
+        "repayment": "536",
+        "interestLeftInOldPool": "57"
+      }
+    },
+    "completed": true,
+    "final": {
+      "block": 12258940,
+      "old": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "next": [
+        [
+          "5000",
+          "2000000",
+          "17045000"
+        ],
+        [
+          "2000000",
+          "479",
+          "4943"
+        ]
+      ],
+      "wallet": [
+        "2000000",
+        "479"
+      ]
+    },
+    "ethAfter": "0.035400238431332395"
+  },
+  "acceptance": {
+    "status": "failed",
+    "initial": {
+      "block": 12258943,
+      "next": [
+        [
+          "5000",
+          "2000000",
+          "17045000"
+        ],
+        [
+          "2000000",
+          "479",
+          "4943"
+        ]
+      ],
+      "wallet": [
+        "2000000",
+        "479"
+      ]
+    },
+    "units": "6-decimal wrapper base units",
+    "requestGasLimit": 3600000,
+    "finalizeGasLimit": 2400000,
+    "latencyLimitSeconds": 180,
+    "requestTtlSeconds": 300,
+    "confirmationDepth": 1,
+    "samples": [
+      {
+        "direction": "m1",
+        "amountClass": "positive",
+        "before": {
+          "block": 12258966,
+          "next": [
+            [
+              "5000",
+              "2017600",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "479",
+              "4943"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "479"
+          ]
+        },
+        "request": {
+          "tx": "0x0b07422c579181e0eac816a1bef914df5f4de3dc22e6ba3b06ed6965cda944dc",
+          "block": 12258967,
+          "gas": "2221347",
+          "status": 1
+        },
+        "finalityBlock": 12258967,
+        "requestId": "3",
+        "safetyHandle": "0x5b7cc1bc8c7bce2515bc819d4b2f6263becef80b91ff0000000000aa36a70000",
+        "deadline": "1796245404",
+        "price": "167463019303",
+        "proofLatencySeconds": 15.5780662,
+        "safe": true,
+        "proofHash": "0xc0842103bd1e6f6835f316e1d42bdc11cea96b96550219176164bb4ffc217ecd",
+        "requestTimestamp": 1796245116,
+        "secondsFromRequestBlockToProof": 14.937,
+        "finalize": {
+          "tx": "0x90a161d10d7dc9e6eddeebbf9ea827243f2709839d664de72d858782d73fae05",
+          "block": 12258969,
+          "gas": "3151370",
+          "status": 1
+        },
+        "proofToFinalizeSeconds": 9.751349400000006,
+        "amount": "481",
+        "after": {
+          "block": 12258969,
+          "next": [
+            [
+              "4519",
+              "2022240",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4943"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "479"
+          ]
+        },
+        "events": {
+          "request": [
+            "NettingRequested"
+          ],
+          "finalize": [
+            "PublicDecryptionVerified",
+            "ConfidentialTransfer",
+            "GhostGateCollateralReleased",
+            "GhostGateDebtCredited",
+            "NettingFinalized"
+          ]
+        },
+        "underlyingErc20Transfers": 0,
+        "result": "success"
+      },
+      {
+        "direction": "m1",
+        "amountClass": "zero",
+        "before": {
+          "block": 12258977,
+          "next": [
+            [
+              "5000",
+              "2022240",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "0"
+          ]
+        },
+        "request": {
+          "tx": "0x896d86846f178c2f22a56fe7bd194d8b3b2ba41ce4084fd85fc300f63436febf",
+          "block": 12258979,
+          "gas": "2221347",
+          "status": 1
+        },
+        "finalityBlock": 12258979,
+        "requestId": "4",
+        "safetyHandle": "0x10223ca69ef29a8dc9ed86995150b373ab97cfb623ff0000000000aa36a70000",
+        "deadline": "1796245536",
+        "price": "167463019303",
+        "proofLatencySeconds": 17.102229599999962,
+        "safe": true,
+        "proofHash": "0xf03384b69cb85ba6f9c2aaf8986489afbd1aa536be804ccc1ab45b5f9b81b35f",
+        "requestTimestamp": 1796245260,
+        "secondsFromRequestBlockToProof": 16.983,
+        "finalize": {
+          "tx": "0xc54618c900539e7008ec128d468caa5a8f76781b1a2ce4919ab1f333dde08260",
+          "block": 12258981,
+          "gas": "3151366",
+          "status": 1
+        },
+        "proofToFinalizeSeconds": 7.134209700000007,
+        "amount": "0",
+        "after": {
+          "block": 12258981,
+          "next": [
+            [
+              "5000",
+              "2026486",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "0"
+          ]
+        },
+        "events": {
+          "request": [
+            "NettingRequested"
+          ],
+          "finalize": [
+            "PublicDecryptionVerified",
+            "ConfidentialTransfer",
+            "GhostGateCollateralReleased",
+            "GhostGateDebtCredited",
+            "NettingFinalized"
+          ]
+        },
+        "underlyingErc20Transfers": 0,
+        "result": "success"
+      },
+      {
+        "direction": "m1",
+        "amountClass": "positive",
+        "before": {
+          "block": 12258986,
+          "next": [
+            [
+              "5000",
+              "2026486",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "100",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "100"
+          ]
+        },
+        "request": {
+          "tx": "0x551e18a846849ddcf5f1e6e05c8624d46ca5d69919556c5be437de9611daebae",
+          "block": 12258987,
+          "gas": "2221347",
+          "status": 1
+        },
+        "finalityBlock": 12258987,
+        "requestId": "5",
+        "safetyHandle": "0xfd87b278966e2b6dc293316849522a981964e2d3b4ff0000000000aa36a70000",
+        "deadline": "1796245644",
+        "price": "167463019303",
+        "proofLatencySeconds": 17.085511999999987,
+        "safe": true,
+        "proofHash": "0x1fdb94f530dd54c8ca6762f5fb268e286823e4d0b393000e990b384e53cc190f",
+        "requestTimestamp": 1796245368,
+        "secondsFromRequestBlockToProof": 16.273,
+        "finalize": {
+          "tx": "0x1e0f776b68f0a93fad687333b2309e14c56adccfc7d967e1dea6f9fc7afab2ac",
+          "block": 12258989,
+          "gas": "3151342",
+          "status": 1
+        },
+        "proofToFinalizeSeconds": 7.8004604999999865,
+        "amount": "100",
+        "after": {
+          "block": 12258989,
+          "next": [
+            [
+              "4900",
+              "2029728",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "100"
+          ]
+        },
+        "events": {
+          "request": [
+            "NettingRequested"
+          ],
+          "finalize": [
+            "PublicDecryptionVerified",
+            "ConfidentialTransfer",
+            "GhostGateCollateralReleased",
+            "GhostGateDebtCredited",
+            "NettingFinalized"
+          ]
+        },
+        "underlyingErc20Transfers": 0,
+        "result": "success"
+      },
+      {
+        "direction": "m1",
+        "amountClass": "zero",
+        "before": {
+          "block": 12258994,
+          "next": [
+            [
+              "5000",
+              "2029728",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "0"
+          ]
+        },
+        "request": {
+          "tx": "0x591ba555a6292e2d2d1e0fa2a9b6013640c385fb34994ea4a2a4cbae0d58fb93",
+          "block": 12258995,
+          "gas": "2221347",
+          "status": 1
+        },
+        "finalityBlock": 12258995,
+        "requestId": "6",
+        "safetyHandle": "0xc86be5c236b2bb42e9106234fd5fd8eaf7ba516dd1ff0000000000aa36a70000",
+        "deadline": "1796245752",
+        "price": "167463019303",
+        "proofLatencySeconds": 14.827079799999948,
+        "safe": true,
+        "proofHash": "0xcaec9f74e8fea1d8f8d04b16442bee5cb99699a67f119c2ca60615d9da61b2dd",
+        "requestTimestamp": 1796245476,
+        "secondsFromRequestBlockToProof": 15.152,
+        "finalize": {
+          "tx": "0x6722c6b671802f7390387db133a06d87706e0c33af1fe41a6aa152bbc953c72d",
+          "block": 12258997,
+          "gas": "3151370",
+          "status": 1
+        },
+        "proofToFinalizeSeconds": 9.941506099999998,
+        "amount": "0",
+        "after": {
+          "block": 12258997,
+          "next": [
+            [
+              "5000",
+              "2032975",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "0"
+          ]
+        },
+        "events": {
+          "request": [
+            "NettingRequested"
+          ],
+          "finalize": [
+            "PublicDecryptionVerified",
+            "ConfidentialTransfer",
+            "GhostGateCollateralReleased",
+            "GhostGateDebtCredited",
+            "NettingFinalized"
+          ]
+        },
+        "underlyingErc20Transfers": 0,
+        "result": "success"
+      },
+      {
+        "direction": "m1",
+        "amountClass": "positive",
+        "before": {
+          "block": 12259001,
+          "next": [
+            [
+              "5000",
+              "2032975",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "100",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "100"
+          ]
+        },
+        "request": {
+          "tx": "0xf8212a932ff5f068492b21e9c06626dc3a4c232f35751fb0b2d5f832dfe9fdc4",
+          "block": 12259002,
+          "gas": "2221347",
+          "status": 1
+        },
+        "finalityBlock": 12259002,
+        "requestId": "7",
+        "safetyHandle": "0xc2fdcfd45a1ffc3ad3818d1484c56405298a37ccfbff0000000000aa36a70000",
+        "deadline": "1796245860",
+        "price": "167463019303",
+        "proofLatencySeconds": 15.485306699999958,
+        "safe": true,
+        "proofHash": "0xb1afe7d2ba82b57d7d4d2032499e727cd9ac3052583f7ff768f5a3d3d06a8926",
+        "requestTimestamp": 1796245572,
+        "secondsFromRequestBlockToProof": 15.79,
+        "finalize": {
+          "tx": "0xaa4f740cb17fe6e5fe8e592778f5d3cd2b0e1e3b28666e6e70359b20537f0dd3",
+          "block": 12259004,
+          "gas": "3151382",
+          "status": 1
+        },
+        "proofToFinalizeSeconds": 7.78667240000004,
+        "amount": "100",
+        "after": {
+          "block": 12259004,
+          "next": [
+            [
+              "4900",
+              "2035821",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "100"
+          ]
+        },
+        "events": {
+          "request": [
+            "NettingRequested"
+          ],
+          "finalize": [
+            "PublicDecryptionVerified",
+            "ConfidentialTransfer",
+            "GhostGateCollateralReleased",
+            "GhostGateDebtCredited",
+            "NettingFinalized"
+          ]
+        },
+        "underlyingErc20Transfers": 0,
+        "result": "success"
+      },
+      {
+        "direction": "m1",
+        "amountClass": "zero",
+        "before": {
+          "block": 12259008,
+          "next": [
+            [
+              "5000",
+              "2035821",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "0"
+          ]
+        },
+        "request": {
+          "tx": "0xc6d70cf38dead9caef472cca75d1a7c877b2d434c531cfceade7fc806b40aabe",
+          "block": 12259009,
+          "gas": "2221347",
+          "status": 1
+        },
+        "finalityBlock": 12259009,
+        "requestId": "8",
+        "safetyHandle": "0xa5c8e0c650279abbd133bb86035cb5bba383a1653eff0000000000aa36a70000",
+        "deadline": "1796245944",
+        "price": "167463019303",
+        "proofLatencySeconds": 15.515756099999999,
+        "safe": true,
+        "proofHash": "0x49b168741f0c6948faa97afc915004f48aeaccf794388ecb3eb478449d9a16f5",
+        "requestTimestamp": 1796245680,
+        "secondsFromRequestBlockToProof": 15.755,
+        "finalize": {
+          "tx": "0xca9ab1342bf05a26598a33fc5dc21a62ea7885ef09d2589018f7e5b60267f555",
+          "block": 12259011,
+          "gas": "3151370",
+          "status": 1
+        },
+        "proofToFinalizeSeconds": 8.3739911000001,
+        "amount": "0",
+        "after": {
+          "block": 12259011,
+          "next": [
+            [
+              "5000",
+              "2039078",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "0"
+          ]
+        },
+        "events": {
+          "request": [
+            "NettingRequested"
+          ],
+          "finalize": [
+            "PublicDecryptionVerified",
+            "ConfidentialTransfer",
+            "GhostGateCollateralReleased",
+            "GhostGateDebtCredited",
+            "NettingFinalized"
+          ]
+        },
+        "underlyingErc20Transfers": 0,
+        "result": "success"
+      },
+      {
+        "direction": "m1",
+        "amountClass": "positive",
+        "before": {
+          "block": 12259016,
+          "next": [
+            [
+              "5000",
+              "2039078",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "100",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "100"
+          ]
+        },
+        "request": {
+          "tx": "0xba1f9377646fef446a5f27939827c38cd19077279ca45b14c27f5801429eb610",
+          "block": 12259017,
+          "gas": "2221343",
+          "status": 1
+        },
+        "finalityBlock": 12259017,
+        "requestId": "9",
+        "safetyHandle": "0xdd3e900ebfb555b822eb082ad4ca31a0da62a56782ff0000000000aa36a70000",
+        "deadline": "1796246064",
+        "price": "167463019303",
+        "proofLatencySeconds": 15.48302899999998,
+        "safe": true,
+        "proofHash": "0x097c25683ea98035da9d9c92908a131bc3cbaaac2a3370e67211b69174a83d17",
+        "requestTimestamp": 1796245776,
+        "secondsFromRequestBlockToProof": 15.648,
+        "finalize": {
+          "tx": "0x37018c881bed4746ec6cdb450f9bc71e1551936d9ba4d2f1ee3eec89ded16335",
+          "block": 12259019,
+          "gas": "3151382",
+          "status": 1
+        },
+        "proofToFinalizeSeconds": 8.620194200000027,
+        "amount": "100",
+        "after": {
+          "block": 12259019,
+          "next": [
+            [
+              "4900",
+              "2041932",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "100"
+          ]
+        },
+        "events": {
+          "request": [
+            "NettingRequested"
+          ],
+          "finalize": [
+            "PublicDecryptionVerified",
+            "ConfidentialTransfer",
+            "GhostGateCollateralReleased",
+            "GhostGateDebtCredited",
+            "NettingFinalized"
+          ]
+        },
+        "underlyingErc20Transfers": 0,
+        "result": "success"
+      },
+      {
+        "direction": "m1",
+        "amountClass": "zero",
+        "before": {
+          "block": 12259025,
+          "next": [
+            [
+              "5000",
+              "2041932",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "0"
+          ]
+        },
+        "request": {
+          "tx": "0x7a04605e05b4b64f687200bb9effb274c1db1e46a9ca6d48c1b8fa5d6108d606",
+          "block": 12259026,
+          "gas": "2221347",
+          "status": 1
+        },
+        "finalityBlock": 12259026,
+        "requestId": "10",
+        "safetyHandle": "0x1b99e6705bd5df93d52684334231a9554f2c0bb7fbff0000000000aa36a70000",
+        "deadline": "1796246172",
+        "price": "167463019303",
+        "proofLatencySeconds": 14.854917399999918,
+        "safe": true,
+        "proofHash": "0x23ac2e79b5fb36743aabdec00d5c927b1904ffe92b4094603a96de2aa40b5a9f",
+        "requestTimestamp": 1796245896,
+        "secondsFromRequestBlockToProof": 14.95,
+        "finalize": {
+          "tx": "0x464001b8382d8f8fd252d6cfe93bab6e590170dc9f89531eafd8291755e61b02",
+          "block": 12259028,
+          "gas": "3151394",
+          "status": 1
+        },
+        "proofToFinalizeSeconds": 8.543437900000018,
+        "amount": "0",
+        "after": {
+          "block": 12259028,
+          "next": [
+            [
+              "5000",
+              "2045607",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "0"
+          ]
+        },
+        "events": {
+          "request": [
+            "NettingRequested"
+          ],
+          "finalize": [
+            "PublicDecryptionVerified",
+            "ConfidentialTransfer",
+            "GhostGateCollateralReleased",
+            "GhostGateDebtCredited",
+            "NettingFinalized"
+          ]
+        },
+        "underlyingErc20Transfers": 0,
+        "result": "success"
+      },
+      {
+        "direction": "m1",
+        "amountClass": "positive",
+        "before": {
+          "block": 12259031,
+          "next": [
+            [
+              "5000",
+              "2045607",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "100",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "100"
+          ]
+        },
+        "request": {
+          "tx": "0x950383641c5dc58f93d23856cfb2afef130098eb5b85c4d6746653b3bd2257bb",
+          "block": 12259032,
+          "gas": "2221347",
+          "status": 1
+        },
+        "finalityBlock": 12259032,
+        "requestId": "11",
+        "safetyHandle": "0x5bd8f3d9c74c981dc6bb61faacdf28133619329bf8ff0000000000aa36a70000",
+        "deadline": "1796246292",
+        "price": "167463019303",
+        "proofLatencySeconds": 15.519802799999947,
+        "safe": true,
+        "proofHash": "0xc14eba25910e46c75680d03dddb20103f4dbb7f1314bc08fb9205de0cd89432b",
+        "requestTimestamp": 1796246004,
+        "secondsFromRequestBlockToProof": 15.158,
+        "finalize": {
+          "tx": "0x012618794c98ced5af033241b5512492259b705956d4f08f2b2d996de3677f67",
+          "block": 12259034,
+          "gas": "3151358",
+          "status": 1
+        },
+        "proofToFinalizeSeconds": 9.402712800000096,
+        "amount": "100",
+        "after": {
+          "block": 12259034,
+          "next": [
+            [
+              "4900",
+              "2048879",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "100"
+          ]
+        },
+        "events": {
+          "request": [
+            "NettingRequested"
+          ],
+          "finalize": [
+            "PublicDecryptionVerified",
+            "ConfidentialTransfer",
+            "GhostGateCollateralReleased",
+            "GhostGateDebtCredited",
+            "NettingFinalized"
+          ]
+        },
+        "underlyingErc20Transfers": 0,
+        "result": "success"
+      },
+      {
+        "direction": "m1",
+        "amountClass": "zero",
+        "before": {
+          "block": 12259038,
+          "next": [
+            [
+              "5000",
+              "2048879",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "0"
+          ]
+        },
+        "request": {
+          "tx": "0xf98e0a6bd068b3cc31d34ff12094a02a3786dd24caf86a9cb66004025fa2c016",
+          "block": 12259039,
+          "gas": "2221347",
+          "status": 1
+        },
+        "finalityBlock": 12259039,
+        "requestId": "12",
+        "safetyHandle": "0xb33508de013488dec516660aa32dd43a9f2870e221ff0000000000aa36a70000",
+        "deadline": "1796246376",
+        "price": "167463019303",
+        "proofLatencySeconds": 17.04273809999996,
+        "safe": true,
+        "proofHash": "0x1f27401545d304090f9e9fc2fd134a32d3f45df1a93be88c72360baa9c03a9d4",
+        "requestTimestamp": 1796246088,
+        "secondsFromRequestBlockToProof": 16.624,
+        "finalize": {
+          "tx": "0xd92570481dc90a0342580fad2204f4d5f3dc1de08cd929654344e45dc34e2c82",
+          "block": 12259041,
+          "gas": "3151358",
+          "status": 1
+        },
+        "proofToFinalizeSeconds": 6.580306700000074,
+        "amount": "0",
+        "after": {
+          "block": 12259041,
+          "next": [
+            [
+              "5000",
+              "2051337",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "0"
+          ]
+        },
+        "events": {
+          "request": [
+            "NettingRequested"
+          ],
+          "finalize": [
+            "PublicDecryptionVerified",
+            "ConfidentialTransfer",
+            "GhostGateCollateralReleased",
+            "GhostGateDebtCredited",
+            "NettingFinalized"
+          ]
+        },
+        "underlyingErc20Transfers": 0,
+        "result": "success"
+      },
+      {
+        "direction": "m0",
+        "amountClass": "positive",
+        "before": {
+          "block": 12259041,
+          "next": [
+            [
+              "5000",
+              "2051337",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "0"
+          ]
+        },
+        "request": {
+          "tx": "0x021da705627d570fa4f46499cedc6f497e8dcbed3c4e60037602fb10180d98ed",
+          "block": 12259043,
+          "gas": "2221672",
+          "status": 1
+        },
+        "finalityBlock": 12259043,
+        "requestId": "13",
+        "safetyHandle": "0xa08ac3af4ed425f909e04b1b989dc9941e5f2bd8e5ff0000000000aa36a70000",
+        "deadline": "1796246412",
+        "price": "167463019303",
+        "proofLatencySeconds": 17.010493000000018,
+        "safe": true,
+        "proofHash": "0x1562d10a8e9e9dba7fb2050338ab119fa1fd8db67056afb5cc81e1e9f81977c3",
+        "requestTimestamp": 1796246136,
+        "secondsFromRequestBlockToProof": 16.403,
+        "finalize": {
+          "tx": "0xc7f56426e6c0bc31437fa6a1da0179d412096b14c20fbef87a1fb60683a4795a",
+          "block": 12259044,
+          "gas": "3151227",
+          "status": 1
+        },
+        "proofToFinalizeSeconds": 7.99456110000005,
+        "amount": "2000000",
+        "after": {
+          "block": 12259044,
+          "next": [
+            [
+              "5000",
+              "52772",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "0"
+          ]
+        },
+        "events": {
+          "request": [
+            "NettingRequested"
+          ],
+          "finalize": [
+            "PublicDecryptionVerified",
+            "ConfidentialTransfer",
+            "GhostGateCollateralReleased",
+            "GhostGateDebtCredited",
+            "NettingFinalized"
+          ]
+        },
+        "underlyingErc20Transfers": 0,
+        "result": "success"
+      },
+      {
+        "direction": "m0",
+        "amountClass": "zero",
+        "before": {
+          "block": 12259045,
+          "next": [
+            [
+              "5000",
+              "52772",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "0"
+          ]
+        },
+        "request": {
+          "tx": "0xe8cec751030bbf4ba92080b9b3b09b292ab5d539a19bbc38fac371b8b7c12759",
+          "block": 12259046,
+          "gas": "2221672",
+          "status": 1
+        },
+        "finalityBlock": 12259046,
+        "requestId": "14",
+        "safetyHandle": "0x785d1685bf3f8edf4ab15153e21cbddc98a6c68021ff0000000000aa36a70000",
+        "deadline": "1796246472",
+        "price": "167463019303",
+        "proofLatencySeconds": 14.800858000000007,
+        "safe": true,
+        "proofHash": "0x0b8f2b1d64dd3d3aab282231fd79bf4217b217762720e3f59b137f9f77a0ae6b",
+        "requestTimestamp": 1796246196,
+        "secondsFromRequestBlockToProof": 14.569,
+        "finalize": {
+          "tx": "0xe3fbd2f91cc8e6869e59c7132105bf81e6efb73b05014bbe57c25a72962ba992",
+          "block": 12259048,
+          "gas": "3151227",
+          "status": 1
+        },
+        "proofToFinalizeSeconds": 9.196119299999904,
+        "amount": "0",
+        "after": {
+          "block": 12259048,
+          "next": [
+            [
+              "5000",
+              "52819",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "0"
+          ]
+        },
+        "events": {
+          "request": [
+            "NettingRequested"
+          ],
+          "finalize": [
+            "PublicDecryptionVerified",
+            "ConfidentialTransfer",
+            "GhostGateCollateralReleased",
+            "GhostGateDebtCredited",
+            "NettingFinalized"
+          ]
+        },
+        "underlyingErc20Transfers": 0,
+        "result": "success"
+      },
+      {
+        "direction": "m0",
+        "amountClass": "positive",
+        "before": {
+          "block": 12259060,
+          "next": [
+            [
+              "5000",
+              "100000",
+              "17045000"
+            ],
+            [
+              "100000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1947145",
+            "0"
+          ]
+        },
+        "request": {
+          "tx": "0x05bae07411147398750d922a854f54835e9867079efac2e45e02eb8fa8a867da",
+          "block": 12259061,
+          "gas": "2221672",
+          "status": 1
+        },
+        "finalityBlock": 12259061,
+        "requestId": "15",
+        "safetyHandle": "0xe9d1e2b477d97f609a87c8a0e199ea272982ed4f53ff0000000000aa36a70000",
+        "deadline": "1796246664",
+        "price": "167463019303",
+        "proofLatencySeconds": 14.82395669999998,
+        "safe": true,
+        "proofHash": "0xa7ad142078c34c774c0d2112247815bc2ada13b4c20a3252cedcc93b0b642cd6",
+        "requestTimestamp": 1796246376,
+        "secondsFromRequestBlockToProof": 13.998,
+        "finalize": {
+          "tx": "0xe3295a3f5434c1cdfcad86ab23e7160606d610e8989ad1f4b02c9813ec9809d5",
+          "block": 12259063,
+          "gas": "3151251",
+          "status": 1
+        },
+        "proofToFinalizeSeconds": 9.709076000000117,
+        "amount": "100000",
+        "after": {
+          "block": 12259063,
+          "next": [
+            [
+              "5000",
+              "120",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1947145",
+            "0"
+          ]
+        },
+        "events": {
+          "request": [
+            "NettingRequested"
+          ],
+          "finalize": [
+            "PublicDecryptionVerified",
+            "ConfidentialTransfer",
+            "GhostGateCollateralReleased",
+            "GhostGateDebtCredited",
+            "NettingFinalized"
+          ]
+        },
+        "underlyingErc20Transfers": 0,
+        "result": "success"
+      },
+      {
+        "direction": "m0",
+        "amountClass": "zero",
+        "before": {
+          "block": 12259064,
+          "next": [
+            [
+              "5000",
+              "120",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1947145",
+            "0"
+          ]
+        },
+        "request": {
+          "tx": "0x2af28f867d86f3076fa088d47d066211eaf3d4886951845746313a4b52cf9a19",
+          "block": 12259065,
+          "gas": "2221668",
+          "status": 1
+        },
+        "finalityBlock": 12259065,
+        "requestId": "16",
+        "safetyHandle": "0xcbf876603fec1c7fb86873b284086b696c7b6ce135ff0000000000aa36a70000",
+        "deadline": "1796246712",
+        "price": "167463019303",
+        "proofLatencySeconds": 15.457441000000108,
+        "safe": true,
+        "proofHash": "0x184ee15d3bb6fafdc9d2fe1d7520c71f18fa69451817b82a77740c760fc9b540",
+        "requestTimestamp": 1796246424,
+        "secondsFromRequestBlockToProof": 15.321,
+        "finalize": {
+          "tx": "0x80b774a5628abc3c182bcc503063e0147a5bf4fd7d45e6e66ce4dc9c088c0400",
+          "block": 12259067,
+          "gas": "3151227",
+          "status": 1
+        },
+        "proofToFinalizeSeconds": 8.510217500000028,
+        "amount": "0",
+        "after": {
+          "block": 12259067,
+          "next": [
+            [
+              "5000",
+              "120",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1947145",
+            "0"
+          ]
+        },
+        "events": {
+          "request": [
+            "NettingRequested"
+          ],
+          "finalize": [
+            "PublicDecryptionVerified",
+            "ConfidentialTransfer",
+            "GhostGateCollateralReleased",
+            "GhostGateDebtCredited",
+            "NettingFinalized"
+          ]
+        },
+        "underlyingErc20Transfers": 0,
+        "result": "success"
+      },
+      {
+        "direction": "m0",
+        "amountClass": "positive",
+        "before": {
+          "block": 12259080,
+          "next": [
+            [
+              "5000",
+              "100000",
+              "17045000"
+            ],
+            [
+              "100000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1947025",
+            "0"
+          ]
+        },
+        "request": {
+          "tx": "0x0899bb4f649f35c14cd612795117569ef5e87407ee6cb81739a1574c75c905ae",
+          "block": 12259081,
+          "gas": "2221672",
+          "status": 1
+        },
+        "finalityBlock": 12259081,
+        "requestId": "17",
+        "safetyHandle": "0xd1fb33076e1b9159ad08b30ecb337bc70161f7d139ff0000000000aa36a70000",
+        "deadline": "1796246904",
+        "price": "167463019303",
+        "proofLatencySeconds": 14.315084700000007,
+        "safe": true,
+        "proofHash": "0x24c69344d41d4da704c6a89e131ddaeae29d3e1538f30318aaf730866ecd52a2",
+        "requestTimestamp": 1796246616,
+        "secondsFromRequestBlockToProof": 14.866,
+        "finalize": {
+          "tx": "0x5aa8748d5be6edf17ba2b8e4c5612daf57a4dc46b74a617358468c442bc0e2b6",
+          "block": 12259084,
+          "gas": "3151247",
+          "status": 1
+        },
+        "proofToFinalizeSeconds": 20.602992499999935,
+        "amount": "100000",
+        "after": {
+          "block": 12259084,
+          "next": [
+            [
+              "5000",
+              "160",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1947025",
+            "0"
+          ]
+        },
+        "events": {
+          "request": [
+            "NettingRequested"
+          ],
+          "finalize": [
+            "PublicDecryptionVerified",
+            "ConfidentialTransfer",
+            "GhostGateCollateralReleased",
+            "GhostGateDebtCredited",
+            "NettingFinalized"
+          ]
+        },
+        "underlyingErc20Transfers": 0,
+        "result": "success"
+      },
+      {
+        "direction": "m0",
+        "amountClass": "zero",
+        "before": {
+          "block": 12259085,
+          "next": [
+            [
+              "5000",
+              "160",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1947025",
+            "0"
+          ]
+        },
+        "request": {
+          "tx": "0xd5122c20e0c7f6626dc4e638379be88925ab49e0e38c9aef44f233b6f15ab7b2",
+          "block": 12259086,
+          "gas": "2221672",
+          "status": 1
+        },
+        "finalityBlock": 12259086,
+        "requestId": "18",
+        "safetyHandle": "0x7ac5d8a9e0b27a7aade9c0875bd845856a0ad95581ff0000000000aa36a70000",
+        "deadline": "1796246964",
+        "price": "167463019303",
+        "proofLatencySeconds": 14.845581500000087,
+        "safe": true,
+        "proofHash": "0xa96b48a4f8daa8b757f45d81b24014c67d86d7ba2b2219ec6462a8a6e997addc",
+        "requestTimestamp": 1796246676,
+        "secondsFromRequestBlockToProof": 14.681,
+        "finalize": {
+          "tx": "0x54ce699adb9fdf331295dcc7c127293e5b2e08f595cf72af44e46439d483ddb1",
+          "block": 12259088,
+          "gas": "3151215",
+          "status": 1
+        },
+        "proofToFinalizeSeconds": 20.451422899999887,
+        "amount": "0",
+        "after": {
+          "block": 12259088,
+          "next": [
+            [
+              "5000",
+              "160",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1947025",
+            "0"
+          ]
+        },
+        "events": {
+          "request": [
+            "NettingRequested"
+          ],
+          "finalize": [
+            "PublicDecryptionVerified",
+            "ConfidentialTransfer",
+            "GhostGateCollateralReleased",
+            "GhostGateDebtCredited",
+            "NettingFinalized"
+          ]
+        },
+        "underlyingErc20Transfers": 0,
+        "result": "success"
+      },
+      {
+        "direction": "m0",
+        "amountClass": "positive",
+        "before": {
+          "block": 12259100,
+          "next": [
+            [
+              "5000",
+              "100000",
+              "17045000"
+            ],
+            [
+              "100000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1946865",
+            "0"
+          ]
+        },
+        "request": {
+          "tx": "0xa5c84dc46c25503c2672bde9a2854147fd3d7e1dbf562c859557febac3512518",
+          "block": 12259101,
+          "gas": "2221672",
+          "status": 1
+        },
+        "finalityBlock": 12259101,
+        "requestId": "19",
+        "safetyHandle": "0x0d0be468ea94a928147edc328be090117938141ba6ff0000000000aa36a70000",
+        "deadline": "1796247180",
+        "price": "167463019303",
+        "proofLatencySeconds": 17.13079780000006,
+        "safe": true,
+        "proofHash": "0x57b40649f776af9ab1bc5212c726413a9434795663fd3072c314e88f86c62959",
+        "requestTimestamp": 1796246892,
+        "secondsFromRequestBlockToProof": 16.348,
+        "finalize": {
+          "tx": "0xd71eb42c2aecb621b87215c1118a787002bb4e443692152550f3722fc7caae17",
+          "block": 12259103,
+          "gas": "3151235",
+          "status": 1
+        },
+        "proofToFinalizeSeconds": 8.347152999999933,
+        "amount": "100000",
+        "after": {
+          "block": 12259103,
+          "next": [
+            [
+              "5000",
+              "160",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1946865",
+            "0"
+          ]
+        },
+        "events": {
+          "request": [
+            "NettingRequested"
+          ],
+          "finalize": [
+            "PublicDecryptionVerified",
+            "ConfidentialTransfer",
+            "GhostGateCollateralReleased",
+            "GhostGateDebtCredited",
+            "NettingFinalized"
+          ]
+        },
+        "underlyingErc20Transfers": 0,
+        "result": "success"
+      },
+      {
+        "direction": "m0",
+        "amountClass": "zero",
+        "before": {
+          "block": 12259104,
+          "next": [
+            [
+              "5000",
+              "160",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1946865",
+            "0"
+          ]
+        },
+        "request": {
+          "tx": "0x50b9c7c989fa4cea1213ba028d02d9b82282999485e26f0532a7091cfcc7f6d3",
+          "block": 12259105,
+          "gas": "2221672",
+          "status": 1
+        },
+        "finalityBlock": 12259105,
+        "requestId": "20",
+        "safetyHandle": "0x585a6ad08e94853c90fff52d26721c9f76e337771eff0000000000aa36a70000",
+        "deadline": "1796247228",
+        "price": "167463019303",
+        "proofLatencySeconds": 15.577390799999936,
+        "safe": true,
+        "proofHash": "0xad621ba50502c75a82b805a4c0758cdd740bea24081f0b354b52ec2d357d40a6",
+        "requestTimestamp": 1796246940,
+        "secondsFromRequestBlockToProof": 15.006,
+        "finalize": {
+          "tx": "0x84d8fee14e5239ced9cdecdfe58074771528cecfbc6d5915702817b65adcf24e",
+          "block": 12259107,
+          "gas": "3151227",
+          "status": 1
+        },
+        "proofToFinalizeSeconds": 8.683220900000073,
+        "amount": "0",
+        "after": {
+          "block": 12259107,
+          "next": [
+            [
+              "5000",
+              "160",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1946865",
+            "0"
+          ]
+        },
+        "events": {
+          "request": [
+            "NettingRequested"
+          ],
+          "finalize": [
+            "PublicDecryptionVerified",
+            "ConfidentialTransfer",
+            "GhostGateCollateralReleased",
+            "GhostGateDebtCredited",
+            "NettingFinalized"
+          ]
+        },
+        "underlyingErc20Transfers": 0,
+        "result": "success"
+      },
+      {
+        "direction": "m0",
+        "amountClass": "positive",
+        "before": {
+          "block": 12259120,
+          "next": [
+            [
+              "5000",
+              "100000",
+              "17045000"
+            ],
+            [
+              "100000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1946705",
+            "0"
+          ]
+        },
+        "request": {
+          "tx": "0x1cf437379e2eb221e8e16d5a49ac2249b42e5f3bfb047eac9fb8150ba72aeef5",
+          "block": 12259122,
+          "gas": "2221672",
+          "status": 1
+        },
+        "finalityBlock": 12259122,
+        "requestId": "21",
+        "safetyHandle": "0xba19ac717b989ea5aecefa6f34bcbf480aa77c6d40ff0000000000aa36a70000",
+        "deadline": "1796247432",
+        "price": "167463019303",
+        "proofLatencySeconds": 15.524597000000067,
+        "safe": true,
+        "proofHash": "0x57dc3a48348375e3735e596fa79d6d46717e94307830186270e11c85a277b807",
+        "requestTimestamp": 1796247156,
+        "secondsFromRequestBlockToProof": 15.831,
+        "finalize": {
+          "tx": "0xfc399ecd9860f3534addfdfaf05478470015aefb1f547a8d2d6bcc23984f92b4",
+          "block": 12259124,
+          "gas": "3151239",
+          "status": 1
+        },
+        "proofToFinalizeSeconds": 7.852816399999894,
+        "amount": "100000",
+        "after": {
+          "block": 12259124,
+          "next": [
+            [
+              "5000",
+              "160",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1946705",
+            "0"
+          ]
+        },
+        "events": {
+          "request": [
+            "NettingRequested"
+          ],
+          "finalize": [
+            "PublicDecryptionVerified",
+            "ConfidentialTransfer",
+            "GhostGateCollateralReleased",
+            "GhostGateDebtCredited",
+            "NettingFinalized"
+          ]
+        },
+        "underlyingErc20Transfers": 0,
+        "result": "success"
+      },
+      {
+        "direction": "m0",
+        "amountClass": "zero",
+        "before": {
+          "block": 12259124,
+          "next": [
+            [
+              "5000",
+              "160",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1946705",
+            "0"
+          ]
+        },
+        "request": {
+          "tx": "0xb43c6500f688c58cc208b5aa3756845116691df1ffa07a3092f53898dc091383",
+          "block": 12259126,
+          "gas": "2221672",
+          "status": 1
+        },
+        "finalityBlock": 12259126,
+        "requestId": "22",
+        "safetyHandle": "0x71f9ac54f4b6fdf21178d3c39f9d1c13805d69a891ff0000000000aa36a70000",
+        "deadline": "1796247480",
+        "price": "167463019303",
+        "proofLatencySeconds": 17.046210400000213,
+        "safe": true,
+        "proofHash": "0x08e1af84b72bbd6bf83c91909d64b29d49464ea7a154f53ac63db6aacead2ca6",
+        "requestTimestamp": 1796247204,
+        "secondsFromRequestBlockToProof": 16.751,
+        "finalize": {
+          "tx": "0xb7dc516a27487c830ddbfac9c94c11f149d60f1209d50e260513657d12937fab",
+          "block": 12259127,
+          "gas": "3151227",
+          "status": 1
+        },
+        "proofToFinalizeSeconds": 7.026634000000079,
+        "amount": "0",
+        "after": {
+          "block": 12259127,
+          "next": [
+            [
+              "5000",
+              "160",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1946705",
+            "0"
+          ]
+        },
+        "events": {
+          "request": [
+            "NettingRequested"
+          ],
+          "finalize": [
+            "PublicDecryptionVerified",
+            "ConfidentialTransfer",
+            "GhostGateCollateralReleased",
+            "GhostGateDebtCredited",
+            "NettingFinalized"
+          ]
+        },
+        "underlyingErc20Transfers": 0,
+        "result": "success"
+      }
+    ],
+    "healthFailures": [
+      {
+        "direction": "m0",
+        "amountClass": "positive",
+        "before": {
+          "block": 12258944,
+          "next": [
+            [
+              "5000",
+              "2000000",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "479",
+              "4943"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "479"
+          ]
+        },
+        "request": {
+          "tx": "0xe077db9a20974099e35a171a56a22c7f1bc74e6f38e80947ce803801f46d117a",
+          "block": 12258945,
+          "gas": "2221672",
+          "status": 1
+        },
+        "finalityBlock": 12258945,
+        "requestId": "1",
+        "safetyHandle": "0x1d5450575f0853148fd4441ccf5a572cc38639ec20ff0000000000aa36a70000",
+        "deadline": "1796245116",
+        "price": "167463019303",
+        "proofLatencySeconds": 15.626779399999997,
+        "safe": false,
+        "proofHash": "0x7ad61e26cfc7770adfbc0a9cec7b6dfe60bd7b365b53fe23c6a7b979dfa9f788",
+        "requestTimestamp": 1796244828,
+        "secondsFromRequestBlockToProof": 16.584,
+        "finalize": {
+          "tx": "0x5e9f7407a6530bd399042d944493f6c1fc29837611cc36cfef0dc3464d32cc47",
+          "block": 12258952,
+          "gas": "445062",
+          "status": 0
+        },
+        "result": "UnsafeNetting",
+        "after": {
+          "block": 12258952,
+          "next": [
+            [
+              "5000",
+              "2000000",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "479",
+              "4943"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "479"
+          ]
+        },
+        "reason": {
+          "source": "m1",
+          "maxMatch": "2000000",
+          "storedSourceDebt": "479",
+          "sourceLimitBefore": "955",
+          "sourceLimitAfter": "0"
+        }
+      },
+      {
+        "direction": "m1",
+        "amountClass": "positive",
+        "before": {
+          "block": 12258958,
+          "next": [
+            [
+              "1755",
+              "2017600",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "479",
+              "4943"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "3724"
+          ]
+        },
+        "request": {
+          "tx": "0x616bdf29b08d72cb81f3befa29146454e13cc27961893b51eb245dbd5942eda5",
+          "block": 12258959,
+          "gas": "2221343",
+          "status": 1
+        },
+        "finalityBlock": 12258959,
+        "requestId": "2",
+        "safetyHandle": "0x96c7e45f229867b64a3d9102e1f8695ef36a9e4c9cff0000000000aa36a70000",
+        "deadline": "1796245284",
+        "price": "167463019303",
+        "proofLatencySeconds": 15.510676300000007,
+        "safe": false,
+        "proofHash": "0x70012b14df0e1d39190b66e5b99b430e1a7956d71be6a445055e5a6b0bb2e135",
+        "requestTimestamp": 1796245020,
+        "secondsFromRequestBlockToProof": 16.12,
+        "finalize": {
+          "tx": "0x85b4ac59aca435898f1395b6dcd3af1385bfd1e8e4e18b7aef649d0e8248b91f",
+          "block": 12258961,
+          "gas": "445084",
+          "status": 0
+        },
+        "proofToFinalizeSeconds": 7.183080499999996,
+        "result": "UnsafeNetting",
+        "after": {
+          "block": 12258961,
+          "next": [
+            [
+              "1755",
+              "2017600",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "479",
+              "4943"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "3724"
+          ]
+        },
+        "reason": {
+          "source": "m0",
+          "maxMatch": "482",
+          "projectedSourceDebt": "2026679",
+          "sourceLimitBefore": "2351180",
+          "sourceLimitAfter": "1705443"
+        }
+      }
+    ],
+    "setupAndRestoreTransactions": [
+      {
+        "stage": "cancel verified M0 unsafe request",
+        "tx": "0xe84783f4500abab15a7936a39d3a4f2dc95e643db7c69b48c7e029a75926960b",
+        "block": 12258953,
+        "gas": "82115",
+        "status": 1
+      },
+      {
+        "stage": "Withdraw collateral from M0",
+        "amount": "3245",
+        "tx": "0x6703aad3ab566dfbd659aa29038cb20699223fc296d277eb5a730e047a5561f5",
+        "block": 12258958,
+        "gas": "2249063",
+        "status": 1,
+        "after": {
+          "block": 12258958,
+          "next": [
+            [
+              "1755",
+              "2017600",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "479",
+              "4943"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "3724"
+          ]
+        }
+      },
+      {
+        "stage": "Cancel confirmed unhealthy sample in M1",
+        "tx": "0xf75784015d009f5a4ddf400dd49b6a0d29e26b2bec0ef99d797eabf0d47c4d49",
+        "block": 12258963,
+        "gas": "82115",
+        "status": 1
+      },
+      {
+        "stage": "Deposit collateral into M0",
+        "amount": "3245",
+        "tx": "0xda914a3f4d9caf3dc409d8d59d3df8514870fedeccdc9c7b3806dd382918553d",
+        "block": 12258966,
+        "gas": "1470631",
+        "status": 1,
+        "after": {
+          "block": 12258966,
+          "next": [
+            [
+              "5000",
+              "2017600",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "479",
+              "4943"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "479"
+          ]
+        }
+      },
+      {
+        "stage": "Withdraw only the wallet shortfall from M1",
+        "amount": "2",
+        "tx": "0x2425d8b4b43ec2cd8303c2f1f3ab3da117cfaa259fd2509696e3d4ed42ae8cfe",
+        "block": 12258973,
+        "gas": "1537299",
+        "status": 1,
+        "after": {
+          "block": 12258973,
+          "next": [
+            [
+              "4519",
+              "2022240",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "481"
+          ]
+        }
+      },
+      {
+        "stage": "Deposit collateral into M0",
+        "amount": "481",
+        "tx": "0x348900e3918a83a7795370ff29305f46bcb628004031fe8232fce19ef9a3178f",
+        "block": 12258977,
+        "gas": "1470639",
+        "status": 1,
+        "after": {
+          "block": 12258977,
+          "next": [
+            [
+              "5000",
+              "2022240",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "0"
+          ]
+        }
+      },
+      {
+        "stage": "Borrow from M1",
+        "amount": "100",
+        "tx": "0x526f4b665c5af34fcf9c37cf3f103a7cdd64a69de5361f91d5f555ae27c24a6c",
+        "block": 12258985,
+        "gas": "2387424",
+        "status": 1,
+        "after": {
+          "block": 12258985,
+          "next": [
+            [
+              "5000",
+              "2026486",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "100",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "100"
+          ]
+        }
+      },
+      {
+        "stage": "Deposit collateral into M0",
+        "amount": "100",
+        "tx": "0xa58626d4b6e4dcff3f8a173240faa8e73ced3441eb82cea349b557bd0889d76b",
+        "block": 12258994,
+        "gas": "1470639",
+        "status": 1,
+        "after": {
+          "block": 12258994,
+          "next": [
+            [
+              "5000",
+              "2029728",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "0"
+          ]
+        }
+      },
+      {
+        "stage": "Borrow from M1",
+        "amount": "100",
+        "tx": "0x7ff4c937ba399826f303c76dead918df5d1549147131a4aecb2a9782e0e652e9",
+        "block": 12259000,
+        "gas": "2387424",
+        "status": 1,
+        "after": {
+          "block": 12259000,
+          "next": [
+            [
+              "5000",
+              "2032975",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "100",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "100"
+          ]
+        }
+      },
+      {
+        "stage": "Deposit collateral into M0",
+        "amount": "100",
+        "tx": "0x4979a45428b46a2ecae051077e9144ca8421e28cea388f9341951e224105051b",
+        "block": 12259008,
+        "gas": "1470619",
+        "status": 1,
+        "after": {
+          "block": 12259008,
+          "next": [
+            [
+              "5000",
+              "2035821",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "0"
+          ]
+        }
+      },
+      {
+        "stage": "Borrow from M1",
+        "amount": "100",
+        "tx": "0xc0a815de1f56279931d1970b57ff6a70d104951a54965df08aee48d35835a5e1",
+        "block": 12259015,
+        "gas": "2387436",
+        "status": 1,
+        "after": {
+          "block": 12259015,
+          "next": [
+            [
+              "5000",
+              "2039078",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "100",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "100"
+          ]
+        }
+      },
+      {
+        "stage": "Deposit collateral into M0",
+        "amount": "100",
+        "tx": "0x015c3a711707f3130cfdee0f22b269a84b7853a9e77a928e319c81b477edb006",
+        "block": 12259024,
+        "gas": "1470643",
+        "status": 1,
+        "after": {
+          "block": 12259024,
+          "next": [
+            [
+              "5000",
+              "2041932",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "0"
+          ]
+        }
+      },
+      {
+        "stage": "Borrow from M1",
+        "amount": "100",
+        "tx": "0xaf5341f23d9b4a1752c3a28a4a346a98cda0a468993534471423cb5271ae0dba",
+        "block": 12259030,
+        "gas": "2387420",
+        "status": 1,
+        "after": {
+          "block": 12259030,
+          "next": [
+            [
+              "5000",
+              "2045607",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "100",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "100"
+          ]
+        }
+      },
+      {
+        "stage": "Deposit collateral into M0",
+        "amount": "100",
+        "tx": "0x1acbbe4ff36674898e3a645c9034439a062523a0dc68d9aa9b8e5e3dcc89999b",
+        "block": 12259038,
+        "gas": "1470643",
+        "status": 1,
+        "after": {
+          "block": 12259038,
+          "next": [
+            [
+              "5000",
+              "2048879",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2000000",
+            "0"
+          ]
+        }
+      },
+      {
+        "stage": "Repay all current debt of M0",
+        "amount": "2000000",
+        "tx": "0x657f51d288031df12b830281eb04a0cd29aaaef36610306eea200988c70202a9",
+        "block": 12259052,
+        "gas": "2146358",
+        "status": 1,
+        "after": {
+          "block": 12259052,
+          "next": [
+            [
+              "5000",
+              "0",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1947145",
+            "0"
+          ]
+        }
+      },
+      {
+        "stage": "Borrow from M0",
+        "amount": "100000",
+        "tx": "0x3845079f30c5ff30cf5ae3dd5c273670fc2631e70136ad1fecb0d8e8414c4e87",
+        "block": 12259056,
+        "gas": "2417448",
+        "status": 1,
+        "after": {
+          "block": 12259056,
+          "next": [
+            [
+              "5000",
+              "100000",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2047145",
+            "0"
+          ]
+        }
+      },
+      {
+        "stage": "Deposit collateral into M1",
+        "amount": "100000",
+        "tx": "0xf35f789579c65f2d4802c41f62cc402ab2ad3685bc7e78f6c41b737e0d4f1ebc",
+        "block": 12259060,
+        "gas": "1470643",
+        "status": 1,
+        "after": {
+          "block": 12259060,
+          "next": [
+            [
+              "5000",
+              "100000",
+              "17045000"
+            ],
+            [
+              "100000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1947145",
+            "0"
+          ]
+        }
+      },
+      {
+        "stage": "Repay all current debt of M0",
+        "amount": "1947145",
+        "tx": "0x4fb0f521eb1dbdfd050ee904a76ff86cb0060864102eed70e6149068057b7b50",
+        "block": 12259071,
+        "gas": "2146362",
+        "status": 1,
+        "after": {
+          "block": 12259071,
+          "next": [
+            [
+              "5000",
+              "0",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1947025",
+            "0"
+          ]
+        }
+      },
+      {
+        "stage": "Borrow from M0",
+        "amount": "100000",
+        "tx": "0xa5c52073c55b223c4454901b081f4bcc157099fa9512f9a4f1399a600226dc50",
+        "block": 12259075,
+        "gas": "2417428",
+        "status": 1,
+        "after": {
+          "block": 12259075,
+          "next": [
+            [
+              "5000",
+              "100000",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2047025",
+            "0"
+          ]
+        }
+      },
+      {
+        "stage": "Deposit collateral into M1",
+        "amount": "100000",
+        "tx": "0x8fd6af34fbdbd0cf6104ae0180f60fbc1523584536ff485f209d20b3c18bf265",
+        "block": 12259079,
+        "gas": "1470643",
+        "status": 1,
+        "after": {
+          "block": 12259079,
+          "next": [
+            [
+              "5000",
+              "100000",
+              "17045000"
+            ],
+            [
+              "100000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1947025",
+            "0"
+          ]
+        }
+      },
+      {
+        "stage": "Repay all current debt of M0",
+        "amount": "1947025",
+        "tx": "0x2bc3728261b39a60559dc5617140dc26c434aa70ac940a70616e6dbf28b6bc38",
+        "block": 12259091,
+        "gas": "2146362",
+        "status": 1,
+        "after": {
+          "block": 12259091,
+          "next": [
+            [
+              "5000",
+              "0",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1946865",
+            "0"
+          ]
+        }
+      },
+      {
+        "stage": "Borrow from M0",
+        "amount": "100000",
+        "tx": "0x7b99575697ec9998c24c8e428536457635ad534a031a6dda847af3176392f7f6",
+        "block": 12259095,
+        "gas": "2417440",
+        "status": 1,
+        "after": {
+          "block": 12259095,
+          "next": [
+            [
+              "5000",
+              "100000",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2046865",
+            "0"
+          ]
+        }
+      },
+      {
+        "stage": "Deposit collateral into M1",
+        "amount": "100000",
+        "tx": "0x21a465ddcfa01fb1d0356c733fadc08bf0d41ab5302d9f1c712292b293f37856",
+        "block": 12259099,
+        "gas": "1470615",
+        "status": 1,
+        "after": {
+          "block": 12259099,
+          "next": [
+            [
+              "5000",
+              "100000",
+              "17045000"
+            ],
+            [
+              "100000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1946865",
+            "0"
+          ]
+        }
+      },
+      {
+        "stage": "Repay all current debt of M0",
+        "amount": "1946865",
+        "tx": "0xe60720c912664179613312c76fb76951696e00ed8c538001115bd25bf499dfb8",
+        "block": 12259111,
+        "gas": "2146346",
+        "status": 1,
+        "after": {
+          "block": 12259111,
+          "next": [
+            [
+              "5000",
+              "0",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1946705",
+            "0"
+          ]
+        }
+      },
+      {
+        "stage": "Borrow from M0",
+        "amount": "100000",
+        "tx": "0x3f30165942a3ab85168ce0a37b05b70eea2bbb753cb31ec50995a2303fbf0e11",
+        "block": 12259115,
+        "gas": "2417440",
+        "status": 1,
+        "after": {
+          "block": 12259115,
+          "next": [
+            [
+              "5000",
+              "100000",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "2046705",
+            "0"
+          ]
+        }
+      },
+      {
+        "stage": "Deposit collateral into M1",
+        "amount": "100000",
+        "tx": "0x533628159596477533a7dd6c374c0a5a5075b7645ebdb053763a5bdb69b1f66e",
+        "block": 12259119,
+        "gas": "1470643",
+        "status": 1,
+        "after": {
+          "block": 12259119,
+          "next": [
+            [
+              "5000",
+              "100000",
+              "17045000"
+            ],
+            [
+              "100000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1946705",
+            "0"
+          ]
+        }
+      },
+      {
+        "stage": "Repay all current debt of M0",
+        "amount": "1946705",
+        "tx": "0x19b1d6abeea15e12b76c73bf45060bbebb15921f8c7e2e25a5c33dc3cefda97a",
+        "block": 12259134,
+        "gas": "2146322",
+        "status": 1,
+        "after": {
+          "block": 12259134,
+          "next": [
+            [
+              "5000",
+              "0",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1946545",
+            "0"
+          ]
+        }
+      },
+      {
+        "stage": "Borrow from M0",
+        "amount": "2000000",
+        "tx": "0x1eb9229600018f1d835ba81f03a2945e28df92e97c3a27c76665be54fa34f731",
+        "block": 12259137,
+        "gas": "2417424",
+        "status": 1,
+        "after": {
+          "block": 12259137,
+          "next": [
+            [
+              "5000",
+              "2000000",
+              "17045000"
+            ],
+            [
+              "0",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "3946545",
+            "0"
+          ]
+        }
+      },
+      {
+        "stage": "Deposit collateral into M1",
+        "amount": "2000000",
+        "tx": "0x94aaf60c9ba298b720346a4fd0a6c22b78262867fef2fee75c7d2f33d3b96221",
+        "block": 12259141,
+        "gas": "1470643",
+        "status": 1,
+        "after": {
+          "block": 12259141,
+          "next": [
+            [
+              "5000",
+              "2000000",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "0",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1946545",
+            "0"
+          ]
+        }
+      },
+      {
+        "stage": "Borrow from M1",
+        "amount": "479",
+        "tx": "0x7284a7d7210bac035cc5be651d549bfe97d75923f80f4bb86dcb3db6da1df3da",
+        "block": 12259145,
+        "gas": "2387420",
+        "status": 1,
+        "after": {
+          "block": 12259145,
+          "next": [
+            [
+              "5000",
+              "2000000",
+              "17045000"
+            ],
+            [
+              "2000000",
+              "479",
+              "4941"
+            ]
+          ],
+          "wallet": [
+            "1946545",
+            "479"
+          ]
+        }
+      }
+    ],
+    "discrepancies": [
+      "Live netting gas exceeded its per-transaction budget"
+    ],
+    "budgetViolations": [
+      {
+        "direction": "m1",
+        "intended": "positive",
+        "request": {
+          "tx": "0x0b07422c579181e0eac816a1bef914df5f4de3dc22e6ba3b06ed6965cda944dc",
+          "block": 12258967,
+          "gas": "2221347",
+          "status": 1
+        },
+        "finalize": {
+          "tx": "0x90a161d10d7dc9e6eddeebbf9ea827243f2709839d664de72d858782d73fae05",
+          "block": 12258969,
+          "gas": "3151370",
+          "status": 1
+        }
+      },
+      {
+        "direction": "m1",
+        "intended": "zero",
+        "request": {
+          "tx": "0x896d86846f178c2f22a56fe7bd194d8b3b2ba41ce4084fd85fc300f63436febf",
+          "block": 12258979,
+          "gas": "2221347",
+          "status": 1
+        },
+        "finalize": {
+          "tx": "0xc54618c900539e7008ec128d468caa5a8f76781b1a2ce4919ab1f333dde08260",
+          "block": 12258981,
+          "gas": "3151366",
+          "status": 1
+        }
+      },
+      {
+        "direction": "m1",
+        "intended": "positive",
+        "request": {
+          "tx": "0x551e18a846849ddcf5f1e6e05c8624d46ca5d69919556c5be437de9611daebae",
+          "block": 12258987,
+          "gas": "2221347",
+          "status": 1
+        },
+        "finalize": {
+          "tx": "0x1e0f776b68f0a93fad687333b2309e14c56adccfc7d967e1dea6f9fc7afab2ac",
+          "block": 12258989,
+          "gas": "3151342",
+          "status": 1
+        }
+      },
+      {
+        "direction": "m1",
+        "intended": "zero",
+        "request": {
+          "tx": "0x591ba555a6292e2d2d1e0fa2a9b6013640c385fb34994ea4a2a4cbae0d58fb93",
+          "block": 12258995,
+          "gas": "2221347",
+          "status": 1
+        },
+        "finalize": {
+          "tx": "0x6722c6b671802f7390387db133a06d87706e0c33af1fe41a6aa152bbc953c72d",
+          "block": 12258997,
+          "gas": "3151370",
+          "status": 1
+        }
+      },
+      {
+        "direction": "m1",
+        "intended": "positive",
+        "request": {
+          "tx": "0xf8212a932ff5f068492b21e9c06626dc3a4c232f35751fb0b2d5f832dfe9fdc4",
+          "block": 12259002,
+          "gas": "2221347",
+          "status": 1
+        },
+        "finalize": {
+          "tx": "0xaa4f740cb17fe6e5fe8e592778f5d3cd2b0e1e3b28666e6e70359b20537f0dd3",
+          "block": 12259004,
+          "gas": "3151382",
+          "status": 1
+        }
+      },
+      {
+        "direction": "m1",
+        "intended": "zero",
+        "request": {
+          "tx": "0xc6d70cf38dead9caef472cca75d1a7c877b2d434c531cfceade7fc806b40aabe",
+          "block": 12259009,
+          "gas": "2221347",
+          "status": 1
+        },
+        "finalize": {
+          "tx": "0xca9ab1342bf05a26598a33fc5dc21a62ea7885ef09d2589018f7e5b60267f555",
+          "block": 12259011,
+          "gas": "3151370",
+          "status": 1
+        }
+      },
+      {
+        "direction": "m1",
+        "intended": "positive",
+        "request": {
+          "tx": "0xba1f9377646fef446a5f27939827c38cd19077279ca45b14c27f5801429eb610",
+          "block": 12259017,
+          "gas": "2221343",
+          "status": 1
+        },
+        "finalize": {
+          "tx": "0x37018c881bed4746ec6cdb450f9bc71e1551936d9ba4d2f1ee3eec89ded16335",
+          "block": 12259019,
+          "gas": "3151382",
+          "status": 1
+        }
+      },
+      {
+        "direction": "m1",
+        "intended": "zero",
+        "request": {
+          "tx": "0x7a04605e05b4b64f687200bb9effb274c1db1e46a9ca6d48c1b8fa5d6108d606",
+          "block": 12259026,
+          "gas": "2221347",
+          "status": 1
+        },
+        "finalize": {
+          "tx": "0x464001b8382d8f8fd252d6cfe93bab6e590170dc9f89531eafd8291755e61b02",
+          "block": 12259028,
+          "gas": "3151394",
+          "status": 1
+        }
+      },
+      {
+        "direction": "m1",
+        "intended": "positive",
+        "request": {
+          "tx": "0x950383641c5dc58f93d23856cfb2afef130098eb5b85c4d6746653b3bd2257bb",
+          "block": 12259032,
+          "gas": "2221347",
+          "status": 1
+        },
+        "finalize": {
+          "tx": "0x012618794c98ced5af033241b5512492259b705956d4f08f2b2d996de3677f67",
+          "block": 12259034,
+          "gas": "3151358",
+          "status": 1
+        }
+      },
+      {
+        "direction": "m1",
+        "intended": "zero",
+        "request": {
+          "tx": "0xf98e0a6bd068b3cc31d34ff12094a02a3786dd24caf86a9cb66004025fa2c016",
+          "block": 12259039,
+          "gas": "2221347",
+          "status": 1
+        },
+        "finalize": {
+          "tx": "0xd92570481dc90a0342580fad2204f4d5f3dc1de08cd929654344e45dc34e2c82",
+          "block": 12259041,
+          "gas": "3151358",
+          "status": 1
+        }
+      },
+      {
+        "direction": "m0",
+        "intended": "positive",
+        "request": {
+          "tx": "0x021da705627d570fa4f46499cedc6f497e8dcbed3c4e60037602fb10180d98ed",
+          "block": 12259043,
+          "gas": "2221672",
+          "status": 1
+        },
+        "finalize": {
+          "tx": "0xc7f56426e6c0bc31437fa6a1da0179d412096b14c20fbef87a1fb60683a4795a",
+          "block": 12259044,
+          "gas": "3151227",
+          "status": 1
+        }
+      },
+      {
+        "direction": "m0",
+        "intended": "zero",
+        "request": {
+          "tx": "0xe8cec751030bbf4ba92080b9b3b09b292ab5d539a19bbc38fac371b8b7c12759",
+          "block": 12259046,
+          "gas": "2221672",
+          "status": 1
+        },
+        "finalize": {
+          "tx": "0xe3fbd2f91cc8e6869e59c7132105bf81e6efb73b05014bbe57c25a72962ba992",
+          "block": 12259048,
+          "gas": "3151227",
+          "status": 1
+        }
+      },
+      {
+        "direction": "m0",
+        "intended": "positive",
+        "request": {
+          "tx": "0x05bae07411147398750d922a854f54835e9867079efac2e45e02eb8fa8a867da",
+          "block": 12259061,
+          "gas": "2221672",
+          "status": 1
+        },
+        "finalize": {
+          "tx": "0xe3295a3f5434c1cdfcad86ab23e7160606d610e8989ad1f4b02c9813ec9809d5",
+          "block": 12259063,
+          "gas": "3151251",
+          "status": 1
+        }
+      },
+      {
+        "direction": "m0",
+        "intended": "zero",
+        "request": {
+          "tx": "0x2af28f867d86f3076fa088d47d066211eaf3d4886951845746313a4b52cf9a19",
+          "block": 12259065,
+          "gas": "2221668",
+          "status": 1
+        },
+        "finalize": {
+          "tx": "0x80b774a5628abc3c182bcc503063e0147a5bf4fd7d45e6e66ce4dc9c088c0400",
+          "block": 12259067,
+          "gas": "3151227",
+          "status": 1
+        }
+      },
+      {
+        "direction": "m0",
+        "intended": "positive",
+        "request": {
+          "tx": "0x0899bb4f649f35c14cd612795117569ef5e87407ee6cb81739a1574c75c905ae",
+          "block": 12259081,
+          "gas": "2221672",
+          "status": 1
+        },
+        "finalize": {
+          "tx": "0x5aa8748d5be6edf17ba2b8e4c5612daf57a4dc46b74a617358468c442bc0e2b6",
+          "block": 12259084,
+          "gas": "3151247",
+          "status": 1
+        }
+      },
+      {
+        "direction": "m0",
+        "intended": "zero",
+        "request": {
+          "tx": "0xd5122c20e0c7f6626dc4e638379be88925ab49e0e38c9aef44f233b6f15ab7b2",
+          "block": 12259086,
+          "gas": "2221672",
+          "status": 1
+        },
+        "finalize": {
+          "tx": "0x54ce699adb9fdf331295dcc7c127293e5b2e08f595cf72af44e46439d483ddb1",
+          "block": 12259088,
+          "gas": "3151215",
+          "status": 1
+        }
+      },
+      {
+        "direction": "m0",
+        "intended": "positive",
+        "request": {
+          "tx": "0xa5c84dc46c25503c2672bde9a2854147fd3d7e1dbf562c859557febac3512518",
+          "block": 12259101,
+          "gas": "2221672",
+          "status": 1
+        },
+        "finalize": {
+          "tx": "0xd71eb42c2aecb621b87215c1118a787002bb4e443692152550f3722fc7caae17",
+          "block": 12259103,
+          "gas": "3151235",
+          "status": 1
+        }
+      },
+      {
+        "direction": "m0",
+        "intended": "zero",
+        "request": {
+          "tx": "0x50b9c7c989fa4cea1213ba028d02d9b82282999485e26f0532a7091cfcc7f6d3",
+          "block": 12259105,
+          "gas": "2221672",
+          "status": 1
+        },
+        "finalize": {
+          "tx": "0x84d8fee14e5239ced9cdecdfe58074771528cecfbc6d5915702817b65adcf24e",
+          "block": 12259107,
+          "gas": "3151227",
+          "status": 1
+        }
+      },
+      {
+        "direction": "m0",
+        "intended": "positive",
+        "request": {
+          "tx": "0x1cf437379e2eb221e8e16d5a49ac2249b42e5f3bfb047eac9fb8150ba72aeef5",
+          "block": 12259122,
+          "gas": "2221672",
+          "status": 1
+        },
+        "finalize": {
+          "tx": "0xfc399ecd9860f3534addfdfaf05478470015aefb1f547a8d2d6bcc23984f92b4",
+          "block": 12259124,
+          "gas": "3151239",
+          "status": 1
+        }
+      },
+      {
+        "direction": "m0",
+        "intended": "zero",
+        "request": {
+          "tx": "0xb43c6500f688c58cc208b5aa3756845116691df1ffa07a3092f53898dc091383",
+          "block": 12259126,
+          "gas": "2221672",
+          "status": 1
+        },
+        "finalize": {
+          "tx": "0xb7dc516a27487c830ddbfac9c94c11f149d60f1209d50e260513657d12937fab",
+          "block": 12259127,
+          "gas": "3151227",
+          "status": 1
+        }
+      }
+    ],
+    "recoveredIssues": [
+      "Pending sender transaction before Finalize M0 unsafe"
+    ],
+    "gasComparisons": [
+      {
+        "direction": "m0",
+        "pair": 1,
+        "requestDeviationPct": 0,
+        "finalizeDeviationPct": 0,
+        "passed": true
+      },
+      {
+        "direction": "m0",
+        "pair": 2,
+        "requestDeviationPct": 0.00018004457903776974,
+        "finalizeDeviationPct": 0.0007616022969925277,
+        "passed": true
+      },
+      {
+        "direction": "m0",
+        "pair": 3,
+        "requestDeviationPct": 0,
+        "finalizeDeviationPct": 0.0010154710182984704,
+        "passed": true
+      },
+      {
+        "direction": "m0",
+        "pair": 4,
+        "requestDeviationPct": 0,
+        "finalizeDeviationPct": 0.00025386872131085114,
+        "passed": true
+      },
+      {
+        "direction": "m0",
+        "pair": 5,
+        "requestDeviationPct": 0,
+        "finalizeDeviationPct": 0.00038080259859693284,
+        "passed": true
+      },
+      {
+        "direction": "m1",
+        "pair": 1,
+        "requestDeviationPct": 0,
+        "finalizeDeviationPct": 0.00012692892297635632,
+        "passed": true
+      },
+      {
+        "direction": "m1",
+        "pair": 2,
+        "requestDeviationPct": 0,
+        "finalizeDeviationPct": 0.0008885103552708655,
+        "passed": true
+      },
+      {
+        "direction": "m1",
+        "pair": 3,
+        "requestDeviationPct": 0,
+        "finalizeDeviationPct": 0.00038078531894895635,
+        "passed": true
+      },
+      {
+        "direction": "m1",
+        "pair": 4,
+        "requestDeviationPct": 0.0001800712451881587,
+        "finalizeDeviationPct": 0.00038078531894895635,
+        "passed": true
+      },
+      {
+        "direction": "m1",
+        "pair": 5,
+        "requestDeviationPct": 0,
+        "finalizeDeviationPct": 0,
+        "passed": true
+      }
+    ],
+    "ttlDerivation": {
+      "maxBlockToProofSeconds": 16.983,
+      "maxProofToFinalizeSeconds": 20.602992499999935,
+      "bufferSeconds": 30,
+      "calculatedSeconds": 68
+    },
+    "recommendedDefaultTtlSeconds": 68,
+    "restored": {
+      "block": 12259146,
+      "next": [
+        [
+          "5000",
+          "2000000",
+          "17045000"
+        ],
+        [
+          "2000000",
+          "479",
+          "4941"
+        ]
+      ],
+      "wallet": [
+        "1946545",
+        "479"
+      ]
+    },
+    "chainWorkEndingEth": "0.033078993668593317"
+  },
+  "keeperChecks": {
+    "limitation": "The installed --check-only sends requestLiquidation when a borrower is supplied. The two CLI invocations used an empty borrower list to preserve the no-transaction requirement. Owner position health is checked separately with read-only calls.",
+    "mode": [
+      "--once",
+      "--check-only"
+    ],
+    "startingNonce": 134,
+    "checks": {
+      "m0": {
+        "pool": "0xc07b496f7bF06C0E179cd7bD02163756ac9E2636",
+        "rateEpoch": "0x7EF866826c414b7eFf4C132D2AbB508E95cD0dF1",
+        "exitCode": 0,
+        "report": {
+          "liquidations": [],
+          "epoch": {
+            "closed": false,
+            "epoch": "0"
+          }
+        },
+        "error": null,
+        "borrowHealthCoveredByCli": false
+      },
+      "m1": {
+        "pool": "0xa478641aBb087b0fC46fEA2CaCe19d3Cbe965A3B",
+        "rateEpoch": "0x0c7E8eA1C1d6e0c479fbe8f77340c61FCF05ad29",
+        "exitCode": 0,
+        "report": {
+          "liquidations": [],
+          "epoch": {
+            "closed": false,
+            "epoch": "0"
+          }
+        },
+        "error": null,
+        "borrowHealthCoveredByCli": false
+      }
+    },
+    "endingNonce": 134,
+    "transactionsBroadcast": 0,
+    "readOnlyOwnerHealth": {
+      "block": 12259149,
+      "price": "165784772990",
+      "markets": {
+        "m0": {
+          "collateral": "5000",
+          "storedDebt": "2000000",
+          "debtWithInterest": "2004600",
+          "maximumHealthyDebt": "6631390",
+          "healthy": true
+        },
+        "m1": {
+          "collateral": "2000000",
+          "storedDebt": "479",
+          "debtWithInterest": "479",
+          "maximumHealthyDebt": "965",
+          "healthy": true
+        }
+      }
+    },
+    "endEth": "0.033078993668593317"
+  }
+}

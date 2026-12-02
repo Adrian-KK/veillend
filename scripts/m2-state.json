@@ -1,0 +1,1384 @@
+{
+  "chainId": 11155111,
+  "vault": "0x466168CC628784EA72A8e6FA4817cB0048E94632",
+  "shareToken": "0x466168CC628784EA72A8e6FA4817cB0048E94632",
+  "debtToken": "0xce793198Cc9Cb46D60EFd2c899Ff6c1aaD270103",
+  "pool": "0x5325029112aB68553d36d6fFf98e4386DF947879",
+  "rateEpoch": "0xFf7dd9B796010eA03C7DF1c4dBC578Ae014C0857",
+  "priceFeed": "0x50344D5f5530E38403858f71E33dd64C7356a629",
+  "activationTime": 1796349336,
+  "keeper": "0x95bBaa8a8516228e9Cb808d4BCE12aAa9FE2fcbf",
+  "deployer": "0x95bBaa8a8516228e9Cb808d4BCE12aAa9FE2fcbf",
+  "deploymentBlock": 12260026,
+  "transactions": {
+    "deployRateEpoch": {
+      "txHash": "0x1431f7b290e1bf41a4cc8ec01c0e3b3ee74f62d45ca23a6abffb559e9f1de530",
+      "status": 1,
+      "nonce": 134,
+      "blockNumber": 12260026,
+      "gasUsed": "1716946",
+      "blockGasLimit": "200000000",
+      "timestamp": 1796259360,
+      "contractAddress": "0xFf7dd9B796010eA03C7DF1c4dBC578Ae014C0857",
+      "gasPrice": "10"
+    },
+    "deployVault": {
+      "txHash": "0x4b8c96f951f4aa2b99b80054c363b1e686459517b606c43c522b57e077cc9b66",
+      "status": 1,
+      "nonce": 135,
+      "blockNumber": 12260027,
+      "gasUsed": "21788033",
+      "blockGasLimit": "199804689",
+      "timestamp": 1796259372,
+      "contractAddress": "0x466168CC628784EA72A8e6FA4817cB0048E94632",
+      "gasPrice": "10"
+    },
+    "authorizeYieldFunding": {
+      "txHash": "0xc73ce651866f91d95b3e484b62f7924898623af11b0dcc9895a814f3c19d6aef",
+      "status": 1,
+      "nonce": 136,
+      "blockNumber": 12260031,
+      "gasUsed": "128389",
+      "blockGasLimit": "200000000",
+      "timestamp": 1796259420,
+      "contractAddress": null,
+      "gasPrice": "10"
+    },
+    "fundYield": {
+      "txHash": "0x00f2fbf806bb050df252b3c08d36017e2755ab846b45b4615cc212be9addbf51",
+      "status": 1,
+      "nonce": 137,
+      "blockNumber": 12260032,
+      "gasUsed": "1309974",
+      "blockGasLimit": "199804689",
+      "timestamp": 1796259444,
+      "contractAddress": null,
+      "gasPrice": "10"
+    },
+    "deployPool": {
+      "txHash": "0x394288ccb30c30ea91d913193e9197438859994743ae336eb2b57cac196b85e4",
+      "status": 1,
+      "nonce": 138,
+      "blockNumber": 12260039,
+      "gasUsed": "28023667",
+      "blockGasLimit": "200000000",
+      "timestamp": 1796259540,
+      "contractAddress": "0x5325029112aB68553d36d6fFf98e4386DF947879",
+      "gasPrice": "9"
+    },
+    "bindPool": {
+      "txHash": "0x2eaefe455a0b02ffa2b776bde80c4ea2785aee9a1e8166857cc63956aaa22591",
+      "status": 1,
+      "nonce": 139,
+      "blockNumber": 12260042,
+      "gasUsed": "142044",
+      "blockGasLimit": "200000000",
+      "timestamp": 1796259588,
+      "contractAddress": null,
+      "gasPrice": "9"
+    },
+    "authorizeSeedLiquidity": {
+      "txHash": "0xde4eec180c3bde19a0ac007428214e0a832bcdee724dd4193b66366bf684e442",
+      "status": 1,
+      "nonce": 140,
+      "blockNumber": 12260047,
+      "gasUsed": "128401",
+      "blockGasLimit": "199804689",
+      "timestamp": 1796259648,
+      "contractAddress": null,
+      "gasPrice": "11"
+    },
+    "seedLiquidity": {
+      "txHash": "0xf1f0e1a94cfb0dfea6161c0db7af7959a349497616f91e9840a62749dade866f",
+      "status": 1,
+      "nonce": 141,
+      "blockNumber": 12260049,
+      "gasUsed": "1610330",
+      "blockGasLimit": "200000000",
+      "timestamp": 1796259672,
+      "contractAddress": null,
+      "gasPrice": "11"
+    },
+    "smoke": {
+      "authorizeDemoVaultDeposit": {
+        "txHash": "0x99deb7d1c5eba2b0946ec076be3d115622bdc1cb32caa9c2e5b4d656ba23db1e",
+        "status": 1,
+        "nonce": 142,
+        "blockNumber": 12260053,
+        "gasUsed": "30469",
+        "blockGasLimit": "199804689",
+        "timestamp": 1796259720,
+        "contractAddress": null,
+        "gasPrice": "12"
+      },
+      "mintDemoSeed": {
+        "txHash": "0xfb518e2242b47660614d37d08be1e587502c0d0a4ac7cee87e617c038cbd7965",
+        "status": 1,
+        "nonce": 143,
+        "blockNumber": 12260055,
+        "gasUsed": "2409760",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796259756,
+        "contractAddress": null,
+        "gasPrice": "13"
+      },
+      "authorizeDemoCollateral": {
+        "txHash": "0x4749797be98cb0aec7388d2f481b03b7b787fbeb9b65d9eeedd01a44177ef33e",
+        "status": 1,
+        "nonce": 144,
+        "blockNumber": 12260059,
+        "gasUsed": "128478",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796259804,
+        "contractAddress": null,
+        "gasPrice": "15"
+      },
+      "depositDemoCollateral": {
+        "txHash": "0xab3c7aaa07c24c390599f4e3c308aa048f2375ed6f069fde6ba9bde5e6badeb7",
+        "status": 1,
+        "nonce": 145,
+        "blockNumber": 12260060,
+        "gasUsed": "2521765",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796259816,
+        "contractAddress": null,
+        "gasPrice": "16"
+      },
+      "open4xPositive": {
+        "txHash": "0x0ef2ddb51828196b0f38e2dfa4bbdb2bec52bdad7a6cb00b5ae427284564d4e7",
+        "status": 1,
+        "nonce": 146,
+        "blockNumber": 12260061,
+        "gasUsed": "4723872",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796259840,
+        "contractAddress": null,
+        "gasPrice": "16"
+      },
+      "open4xZero": {
+        "txHash": "0x02e842756f08ee89236d32960feb21de96aee04450d5f9e14b7310d89e2e41bc",
+        "nonce": 147,
+        "status": 1,
+        "blockNumber": 12260072,
+        "gasUsed": "4723872",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796259984,
+        "contractAddress": null,
+        "gasPrice": "11"
+      },
+      "deleverageTo2Positive": {
+        "txHash": "0x14ed6de75bc08619862dcbe4a48efb860ddc3764e5fe53277a2c9b09460ac65b",
+        "nonce": 148,
+        "status": 1,
+        "blockNumber": 12260079,
+        "gasUsed": "4850152",
+        "blockGasLimit": "199804498",
+        "timestamp": 1796260068,
+        "contractAddress": null,
+        "gasPrice": "10"
+      },
+      "prepareZeroDeleverage2Operator": {
+        "txHash": "0x0bab617d69e19d9347716104e3ba8a9f7aa8c2a433fcfca0f533e49a5da39b70",
+        "nonce": 149,
+        "status": 1,
+        "blockNumber": 12260082,
+        "gasUsed": "30481",
+        "blockGasLimit": "199999428",
+        "timestamp": 1796260128,
+        "contractAddress": null,
+        "gasPrice": "11"
+      },
+      "prepareZeroDeleverage2": {
+        "txHash": "0xd0dcd5842da2f09230ed5ff34c327fce216854a3a8147b04b32a507bd60930c5",
+        "nonce": 150,
+        "status": 1,
+        "blockNumber": 12260083,
+        "gasUsed": "2479140",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796260140,
+        "contractAddress": null,
+        "gasPrice": "11"
+      },
+      "deleverageTo2Zero": {
+        "txHash": "0xd4d3515763c2e281f1ccd94b8683b78b549ccfc941fa1f194dabefeef957971a",
+        "nonce": 151,
+        "status": 1,
+        "blockNumber": 12260085,
+        "gasUsed": "4850152",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796260164,
+        "contractAddress": null,
+        "gasPrice": "13"
+      },
+      "resetAfterTarget2RepayOperator": {
+        "txHash": "0x5369c095b139f496b63d22b2065e5090f26b12c927b87ff46f7a25baa5875914",
+        "nonce": 152,
+        "status": 1,
+        "blockNumber": 12260090,
+        "gasUsed": "30481",
+        "blockGasLimit": "199804689",
+        "timestamp": 1796260224,
+        "contractAddress": null,
+        "gasPrice": "13"
+      },
+      "resetAfterTarget2Repay": {
+        "txHash": "0x33c50d6fd8f1c4b0e9a3d6609eac65f51f522b6d1b3b4559c03d675caa261719",
+        "nonce": 153,
+        "status": 1,
+        "blockNumber": 12260092,
+        "gasUsed": "2479168",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796260248,
+        "contractAddress": null,
+        "gasPrice": "13"
+      },
+      "resetAfterTarget2Withdraw": {
+        "txHash": "0x51047d02b07ee51d3c3055570e934f4611f01d84540b2b061ddbb8f65437a4ab",
+        "nonce": 154,
+        "status": 1,
+        "blockNumber": 12260097,
+        "gasUsed": "2298686",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796260308,
+        "contractAddress": null,
+        "gasPrice": "13"
+      },
+      "resetAfterTarget2RedeemSurplus": {
+        "txHash": "0xce0c7797c5b6f3b84c883769bbbc3950498e52a929e15e455ba0040f33511dcd",
+        "nonce": 155,
+        "status": 1,
+        "blockNumber": 12260101,
+        "gasUsed": "1940847",
+        "blockGasLimit": "199609378",
+        "timestamp": 1796260356,
+        "contractAddress": null,
+        "gasPrice": "15"
+      },
+      "openForTarget1": {
+        "txHash": "0x36cc465945a1ff21d5687742f7852096646c02093a7a29d462412f4f30a93063",
+        "nonce": 156,
+        "status": 1,
+        "blockNumber": 12260102,
+        "gasUsed": "4723872",
+        "blockGasLimit": "199804308",
+        "timestamp": 1796260368,
+        "contractAddress": null,
+        "gasPrice": "14"
+      },
+      "deleverageTo1Positive": {
+        "txHash": "0xe60914712a487ee1d4edfa22df4bef85c11a0274edc8ca94cfe45517053900bf",
+        "nonce": 157,
+        "status": 1,
+        "blockNumber": 12260105,
+        "gasUsed": "4846658",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796260404,
+        "contractAddress": null,
+        "gasPrice": "14"
+      },
+      "deleverageTo1Zero": {
+        "txHash": "0x83d5f6dcd258efaa75499647456741f918ed2719eb3d11041b5cc8f61d7d996d",
+        "nonce": 158,
+        "status": 1,
+        "blockNumber": 12260108,
+        "gasUsed": "4846658",
+        "blockGasLimit": "199804689",
+        "timestamp": 1796260440,
+        "contractAddress": null,
+        "gasPrice": "13"
+      },
+      "resetAfterTarget1MintOperator": {
+        "txHash": "0x5701b6057d18e838baf89f3d12b00e25120adf64c5abd6ab01d6e05d84ce4b75",
+        "nonce": 159,
+        "status": 1,
+        "blockNumber": 12260113,
+        "gasUsed": "30469",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796260500,
+        "contractAddress": null,
+        "gasPrice": "10"
+      },
+      "resetAfterTarget1Mint": {
+        "txHash": "0x8ad6b852cb47c8f8663c478ebd244410ba769d35a5aeebf63f107ad0062b53ab",
+        "nonce": 160,
+        "status": 1,
+        "blockNumber": 12260114,
+        "gasUsed": "2183553",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796260512,
+        "contractAddress": null,
+        "gasPrice": "10"
+      },
+      "resetAfterTarget1CollateralOperator": {
+        "txHash": "0x6ffe499394184047f887be6f4d3ce3d865898600b46ed8ddf912af01964fb27a",
+        "nonce": 161,
+        "status": 1,
+        "blockNumber": 12260118,
+        "gasUsed": "30558",
+        "blockGasLimit": "199999619",
+        "timestamp": 1796260560,
+        "contractAddress": null,
+        "gasPrice": "10"
+      },
+      "resetAfterTarget1CollateralDeposit": {
+        "txHash": "0x2b135b5464699d242f0d6c9453d3bc466d5b01d151afcd8144f0132aca83abf0",
+        "nonce": 162,
+        "status": 1,
+        "blockNumber": 12260119,
+        "gasUsed": "2189631",
+        "blockGasLimit": "199804308",
+        "timestamp": 1796260572,
+        "contractAddress": null,
+        "gasPrice": "10"
+      },
+      "openForGateLiquidation": {
+        "txHash": "0x846708c349a8e395dfa0d97b886c417ec25c8059bfb2c0a29f5c7150aecb2187",
+        "nonce": 163,
+        "status": 1,
+        "blockNumber": 12260121,
+        "gasUsed": "4723872",
+        "blockGasLimit": "199804118",
+        "timestamp": 1796260596,
+        "contractAddress": null,
+        "gasPrice": "11"
+      },
+      "gateInterestNearLimit": {
+        "txHash": "0x97bfe2afc8e45c8e91a8fa4ffa801af3326d2a5ea1d87da69e63201fb90b2bbd",
+        "nonce": 164,
+        "status": 1,
+        "blockNumber": 12260126,
+        "gasUsed": "2491762",
+        "blockGasLimit": "199608618",
+        "timestamp": 1796260656,
+        "contractAddress": null,
+        "gasPrice": "10"
+      },
+      "gateInterestHealthy": {
+        "txHash": "0x7b6b9affba19777944abaf5e8a9f5d32105ed64b52512b0611f13962f99086eb",
+        "nonce": 165,
+        "status": 1,
+        "blockNumber": 12260128,
+        "gasUsed": "1080238",
+        "blockGasLimit": "199998666",
+        "timestamp": 1796260680,
+        "contractAddress": null,
+        "gasPrice": "12"
+      },
+      "gateInterestPoll5": {
+        "txHash": "0x9568c8ac58387813a2ee32da6bc8e218518cf2d159adef7684b21743eadae98c",
+        "nonce": 166,
+        "status": 1,
+        "blockNumber": 12260142,
+        "gasUsed": "982318",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796260884,
+        "contractAddress": null,
+        "gasPrice": "14"
+      },
+      "gateInterestPoll6": {
+        "txHash": "0xc8ffce4e728e240b6b74ff911df5e3fa4ff11f79ca36609f692dcdb9f6b8c7e3",
+        "nonce": 167,
+        "status": 1,
+        "blockNumber": 12260163,
+        "gasUsed": "982314",
+        "blockGasLimit": "199219900",
+        "timestamp": 1796261172,
+        "contractAddress": null,
+        "gasPrice": "10"
+      },
+      "gateInterestPoll7": {
+        "txHash": "0xe0a99987f81de513ce26b1c8b47cf8c4ee13d1af1a4fb689fcabcb13f09de738",
+        "nonce": 168,
+        "status": 1,
+        "blockNumber": 12260182,
+        "gasUsed": "982318",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796261472,
+        "contractAddress": null,
+        "gasPrice": "16"
+      },
+      "gateInterestFinalizeOperator0": {
+        "txHash": "0x4b1f32b9d52d9aa2d3d0eeba5b61665f5788cfd83489dcf299b5b2dedd15d705",
+        "nonce": 169,
+        "status": 1,
+        "blockNumber": 12260183,
+        "gasUsed": "30481",
+        "blockGasLimit": "199804689",
+        "timestamp": 1796261484,
+        "contractAddress": null,
+        "gasPrice": "16"
+      },
+      "gateInterestFinalize0": {
+        "txHash": "0xccb6ff1ca43c50369b68544c0406c786ec95feee80ad16268a2d0d33eb494e9c",
+        "nonce": 170,
+        "status": 1,
+        "blockNumber": 12260184,
+        "gasUsed": "4126779",
+        "blockGasLimit": "199999809",
+        "timestamp": 1796261496,
+        "contractAddress": null,
+        "gasPrice": "17"
+      },
+      "gateInterestResumedUnhealthy": {
+        "txHash": "0x08682706084951d93a0b5e3b2b26fe3372cdd8238e039a4b23f6f440fa47c0e8",
+        "nonce": 171,
+        "status": 1,
+        "blockNumber": 12260198,
+        "gasUsed": "982318",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796261688,
+        "contractAddress": null,
+        "gasPrice": "10"
+      },
+      "gateInterestFinalizeOperator1": {
+        "txHash": "0xb9ab6c9f923384f5b6cab647c305e7f85a167bda861dab1534c151872d03a8ac",
+        "nonce": 172,
+        "status": 1,
+        "blockNumber": 12260199,
+        "gasUsed": "30481",
+        "blockGasLimit": "199804689",
+        "timestamp": 1796261700,
+        "contractAddress": null,
+        "gasPrice": "10"
+      },
+      "gateInterestResumedUnhealthy173": {
+        "txHash": "0x39a9b7304c8d7191a47b04021229c3e227b62ba20410e4c0f766d9a2821285e6",
+        "nonce": 173,
+        "status": 1,
+        "blockNumber": 12260210,
+        "gasUsed": "982318",
+        "blockGasLimit": "199999809",
+        "timestamp": 1796261856,
+        "contractAddress": null,
+        "gasPrice": "12"
+      },
+      "gateInterestFinalizeOperator1_174": {
+        "txHash": "0x5c596bb702867b3aa8d1e1433a23308150d1dd48986c20038ebccc4e277d6417",
+        "nonce": 174,
+        "status": 1,
+        "blockNumber": 12260212,
+        "gasUsed": "30481",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796261880,
+        "contractAddress": null,
+        "gasPrice": "12"
+      },
+      "gateInterestFinalize1": {
+        "txHash": "0xa2160eff37967c73272af1077807293dc60b0163cb51eaf4751187664f9e4da6",
+        "nonce": 175,
+        "status": 1,
+        "blockNumber": 12260214,
+        "gasUsed": "4126779",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796261904,
+        "contractAddress": null,
+        "gasPrice": "12"
+      },
+      "vaultAcl_deposit_positiveOperator": {
+        "txHash": "0x1b71aab0e67ed59ac8f2aa5dd2086212e6079c7e777e83ff54f2b22bb6a4508e",
+        "nonce": 176,
+        "status": 1,
+        "blockNumber": 12260219,
+        "gasUsed": "30469",
+        "blockGasLimit": "199804689",
+        "timestamp": 1796261964,
+        "contractAddress": null,
+        "gasPrice": "14"
+      },
+      "vaultAcl_deposit_positive": {
+        "txHash": "0x90cc3ea6f16df5dd60badf081d53e4d77cf2689b9b811d41f561b4e0a9ae1d3d",
+        "nonce": 177,
+        "status": 1,
+        "blockNumber": 12260220,
+        "gasUsed": "2183541",
+        "blockGasLimit": "199999809",
+        "timestamp": 1796261976,
+        "contractAddress": null,
+        "gasPrice": "14"
+      },
+      "vaultAcl_deposit_zeroOperator": {
+        "txHash": "0x837da293f3fc5b14340bea5e1604857c461b49de4097722d90cb03f6e046606b",
+        "nonce": 178,
+        "status": 1,
+        "blockNumber": 12260225,
+        "gasUsed": "30469",
+        "blockGasLimit": "199804498",
+        "timestamp": 1796262048,
+        "contractAddress": null,
+        "gasPrice": "14"
+      },
+      "vaultAcl_deposit_zero": {
+        "txHash": "0xb9411eb247622c3c62e331d2efdaa0a301ddd0425420c9d29e832b2c5c31f1c0",
+        "nonce": 179,
+        "status": 1,
+        "blockNumber": 12260227,
+        "gasUsed": "2183553",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796262072,
+        "contractAddress": null,
+        "gasPrice": "13"
+      },
+      "vaultAcl_redeem_positive": {
+        "txHash": "0x599303836030758114e7d37b729f9df55351f8b7b62d2fbb3df679e2f53700db",
+        "nonce": 180,
+        "status": 1,
+        "blockNumber": 12260231,
+        "gasUsed": "1940811",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796262144,
+        "contractAddress": null,
+        "gasPrice": "12"
+      },
+      "vaultAcl_redeem_zero": {
+        "txHash": "0xd5947bcefa57463aba16bb55585b157064fedfc0cc3542261b9a71255c14f759",
+        "nonce": 181,
+        "status": 1,
+        "blockNumber": 12260236,
+        "gasUsed": "1940851",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796262216,
+        "contractAddress": null,
+        "gasPrice": "11"
+      },
+      "resetAfterGateLiquidationRepayOperator": {
+        "txHash": "0x6902a81d4084e00722930d7963e3a8a258a8ae12b63248e7039e963a1561c94b",
+        "nonce": 182,
+        "status": 1,
+        "blockNumber": 12260243,
+        "gasUsed": "30481",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796262300,
+        "contractAddress": null,
+        "gasPrice": "11"
+      },
+      "resetAfterGateLiquidationRepay": {
+        "txHash": "0x9061c8314888a163a472503c62cceeb4189d965c6e85a4c639117d3121eaece5",
+        "nonce": 183,
+        "status": 1,
+        "blockNumber": 12260244,
+        "gasUsed": "2479168",
+        "blockGasLimit": "199804689",
+        "timestamp": 1796262312,
+        "contractAddress": null,
+        "gasPrice": "11"
+      },
+      "resetAfterGateLiquidationWithdraw": {
+        "txHash": "0xdf865be35050d06d874c016e2e3b632d76cbadce8ff8704546ae7e1a3764cb53",
+        "nonce": 184,
+        "status": 1,
+        "blockNumber": 12260248,
+        "gasUsed": "2298682",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796262372,
+        "contractAddress": null,
+        "gasPrice": "12"
+      },
+      "resetAfterGateLiquidationRedeemSurplus": {
+        "txHash": "0x583d6c3e750f854931172027bd244b1a89465997bcd1fb8b7aa957bf0613105f",
+        "nonce": 185,
+        "status": 1,
+        "blockNumber": 12260252,
+        "gasUsed": "1940851",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796262420,
+        "contractAddress": null,
+        "gasPrice": "14"
+      },
+      "openForAcceptanceLiquidation": {
+        "txHash": "0x5be31f7e7b7ee00734391b101076dc64e72b3305e88822c3ff019382d0311c7a",
+        "nonce": 186,
+        "status": 1,
+        "blockNumber": 12260253,
+        "gasUsed": "4723872",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796262432,
+        "contractAddress": null,
+        "gasPrice": "13"
+      },
+      "acceptanceInterestNearLimit": {
+        "txHash": "0xcc3aea372e7b1badf119a227765737a7e15c382d44ca70d1d69d2bf817874c13",
+        "nonce": 187,
+        "status": 1,
+        "blockNumber": 12260258,
+        "gasUsed": "2491758",
+        "blockGasLimit": "199804689",
+        "timestamp": 1796262504,
+        "contractAddress": null,
+        "gasPrice": "13"
+      },
+      "acceptanceInterestHealthy": {
+        "txHash": "0x6ccccb2b255bb553396e3bf05beb7b4d1e375afa6487ebfa97626e6c53c93441",
+        "nonce": 188,
+        "status": 1,
+        "blockNumber": 12260261,
+        "gasUsed": "982318",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796262540,
+        "contractAddress": null,
+        "gasPrice": "13"
+      },
+      "acceptanceInterestPoll11": {
+        "txHash": "0x220563c7ea88252090a362384b58b3e1bcc6a22a78abfad6d93249fb3cac00e6",
+        "nonce": 189,
+        "status": 1,
+        "blockNumber": 12260271,
+        "gasUsed": "982314",
+        "blockGasLimit": "199999809",
+        "timestamp": 1796262672,
+        "contractAddress": null,
+        "gasPrice": "1012"
+      },
+      "acceptanceInterestPoll12": {
+        "txHash": "0xbf0c4b7419c5ba2a3fd711595231c1192b0d502f4b981cf635d5ff3f32299782",
+        "nonce": 190,
+        "status": 1,
+        "blockNumber": 12260290,
+        "gasUsed": "982318",
+        "blockGasLimit": "199609569",
+        "timestamp": 1796262972,
+        "contractAddress": null,
+        "gasPrice": "12"
+      },
+      "acceptanceInterestPoll13": {
+        "txHash": "0xc6f25cfae6c7a4698e93bc7d2e8b7021d0517d3eb98521c08d55d7d7a0098734",
+        "nonce": 191,
+        "status": 1,
+        "blockNumber": 12260312,
+        "gasUsed": "982314",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796263284,
+        "contractAddress": null,
+        "gasPrice": "11"
+      },
+      "acceptanceInterestFinalizeOperator0": {
+        "txHash": "0x20902bcd56b90e1c303ee5dccffaefc7ef922fb858d19c340282706ddb928033",
+        "nonce": 192,
+        "status": 1,
+        "blockNumber": 12260313,
+        "gasUsed": "30481",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796263296,
+        "contractAddress": null,
+        "gasPrice": "11"
+      },
+      "restoreDemoRepayOperator": {
+        "txHash": "0x866cf28c99fd06339b984ea5979573ae249444f30f28aab4933e7cc69d7bca57",
+        "nonce": 193,
+        "status": 1,
+        "blockNumber": 12260317,
+        "gasUsed": "30481",
+        "gasPrice": "10",
+        "blockGasLimit": "199609378",
+        "timestamp": 1796263368
+      },
+      "acceptanceInterestResumedUnhealthy194": {
+        "txHash": "0xbf13a41b9f1ec02102e0058f1688774bb6da1ba2307c809b52f71e15289ebef4",
+        "nonce": 194,
+        "status": 1,
+        "blockNumber": 12260324,
+        "gasUsed": "982318",
+        "blockGasLimit": "199999809",
+        "timestamp": 1796263452,
+        "contractAddress": null,
+        "gasPrice": "12"
+      },
+      "acceptanceInterestFinalizeOperator0_195": {
+        "txHash": "0x545565a42a12fb4d062117384f712d4ddd982ce4bb05916d6e1c67a79495b8ae",
+        "nonce": 195,
+        "status": 1,
+        "blockNumber": 12260325,
+        "gasUsed": "30481",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796263464,
+        "contractAddress": null,
+        "gasPrice": "11"
+      },
+      "acceptanceInterestFinalize0": {
+        "txHash": "0x8c268ae01443970a262362b72b1993ac5f111f6e5ac34fa4ecb653c0ab564de3",
+        "nonce": 196,
+        "status": 1,
+        "blockNumber": 12260326,
+        "gasUsed": "4126751",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796263476,
+        "contractAddress": null,
+        "gasPrice": "11"
+      },
+      "restoreDemoRepayOperator_197": {
+        "txHash": "0x59ebde0f7574059611b36da9cd3ca016fb499fc3eb0e77eea392f75e151d7cae",
+        "nonce": 197,
+        "status": 1,
+        "blockNumber": 12260331,
+        "gasUsed": "30481",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796263536,
+        "contractAddress": null,
+        "gasPrice": "12"
+      },
+      "restoreDemoRepay": {
+        "txHash": "0x6c67ffba27bc608502604df6c8f3178296713336f3c45df13281e74896598574",
+        "nonce": 198,
+        "status": 1,
+        "blockNumber": 12260333,
+        "gasUsed": "2479152",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796263572,
+        "contractAddress": null,
+        "gasPrice": "12"
+      },
+      "restoreDemoWithdraw": {
+        "txHash": "0x5325e7bdec353acc33e16e68043ce5cd61c1ce86cf4a21236be16be13de288ff",
+        "nonce": 199,
+        "status": 1,
+        "blockNumber": 12260337,
+        "gasUsed": "2298670",
+        "blockGasLimit": "199999809",
+        "timestamp": 1796263632,
+        "contractAddress": null,
+        "gasPrice": "14"
+      },
+      "restoreDemoRedeemSurplus": {
+        "txHash": "0xbcfa201fca45e0bbdbe2f7c9b229cfb2c90ebfb24b574cd7c439e3aed04d59bc",
+        "nonce": 200,
+        "status": 1,
+        "blockNumber": 12260341,
+        "gasUsed": "1940851",
+        "blockGasLimit": "199804689",
+        "timestamp": 1796263692,
+        "contractAddress": null,
+        "gasPrice": "16"
+      },
+      "keeperM2Health": {
+        "txHash": "0x4a0b81d1ba3af7a6cd33cd41cfc3fe874e93dd54c9928012f1bf3610646d9e4a",
+        "status": 1,
+        "nonce": 201,
+        "blockNumber": 12260345,
+        "gasUsed": "982314",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796263740
+      }
+    }
+  },
+  "gasSamples": [
+    {
+      "path": "4x open",
+      "case": "positive",
+      "network": "sepolia",
+      "codeVersion": "190e0517cc110c6e6791054614ebc8b6435c541d",
+      "depthError": false,
+      "hcu": {
+        "depthHcu": "3590032",
+        "totalHcu": "16539608",
+        "depthLimit": "5000000",
+        "totalLimit": "20000000",
+        "meteredOperations": 121,
+        "meterAddress": "0xa10998783c8CF88D886Bc30307e631D6686F0A22",
+        "implementation": "0xCd9dC3DD488d8f1bB846A6966D20ecdC507Ed79E",
+        "version": "HCULimit v0.5.0",
+        "source": "Sepolia transaction VM replay, HCULimit transient writes"
+      },
+      "transaction": {
+        "txHash": "0x0ef2ddb51828196b0f38e2dfa4bbdb2bec52bdad7a6cb00b5ae427284564d4e7",
+        "nonce": 146,
+        "status": 1,
+        "blockNumber": 12260061,
+        "gasUsed": "4723872",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796259840,
+        "contractAddress": null
+      },
+      "txHash": "0x0ef2ddb51828196b0f38e2dfa4bbdb2bec52bdad7a6cb00b5ae427284564d4e7",
+      "blockNumber": 12260061,
+      "gasUsed": "4723872",
+      "blockGasLimit": "200000000"
+    },
+    {
+      "path": "4x open",
+      "case": "zero",
+      "network": "sepolia",
+      "codeVersion": "190e0517cc110c6e6791054614ebc8b6435c541d",
+      "depthError": false,
+      "transaction": {
+        "txHash": "0x02e842756f08ee89236d32960feb21de96aee04450d5f9e14b7310d89e2e41bc",
+        "nonce": 147,
+        "status": 1,
+        "blockNumber": 12260072,
+        "gasUsed": "4723872",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796259984,
+        "contractAddress": null,
+        "gasPrice": "11"
+      },
+      "txHash": "0x02e842756f08ee89236d32960feb21de96aee04450d5f9e14b7310d89e2e41bc",
+      "blockNumber": 12260072,
+      "gasUsed": "4723872",
+      "blockGasLimit": "200000000",
+      "hcu": {
+        "depthHcu": "3590032",
+        "totalHcu": "16539608",
+        "depthLimit": "5000000",
+        "totalLimit": "20000000",
+        "meteredOperations": 121,
+        "meterAddress": "0xa10998783c8CF88D886Bc30307e631D6686F0A22",
+        "implementation": "0xCd9dC3DD488d8f1bB846A6966D20ecdC507Ed79E",
+        "version": "HCULimit v0.5.0",
+        "source": "Sepolia transaction VM replay, HCULimit transient writes"
+      },
+      "traceRecovery": {
+        "originalError": "Missing Sepolia trace result (no RPC error)",
+        "status": "recovered"
+      }
+    },
+    {
+      "path": "4→2 deleverage",
+      "case": "positive",
+      "network": "sepolia",
+      "codeVersion": "190e0517cc110c6e6791054614ebc8b6435c541d",
+      "depthError": false,
+      "hcu": {
+        "depthHcu": "4138128",
+        "totalHcu": "7931448",
+        "depthLimit": "5000000",
+        "totalLimit": "20000000",
+        "meteredOperations": 59,
+        "meterAddress": "0xa10998783c8CF88D886Bc30307e631D6686F0A22",
+        "implementation": "0xCd9dC3DD488d8f1bB846A6966D20ecdC507Ed79E",
+        "version": "HCULimit v0.5.0",
+        "source": "Sepolia transaction VM replay, HCULimit transient writes"
+      },
+      "transaction": {
+        "txHash": "0x14ed6de75bc08619862dcbe4a48efb860ddc3764e5fe53277a2c9b09460ac65b",
+        "nonce": 148,
+        "status": 1,
+        "blockNumber": 12260079,
+        "gasUsed": "4850152",
+        "blockGasLimit": "199804498",
+        "timestamp": 1796260068,
+        "contractAddress": null,
+        "gasPrice": "10"
+      },
+      "txHash": "0x14ed6de75bc08619862dcbe4a48efb860ddc3764e5fe53277a2c9b09460ac65b",
+      "blockNumber": 12260079,
+      "gasUsed": "4850152",
+      "blockGasLimit": "199804498"
+    },
+    {
+      "path": "4→2 deleverage",
+      "case": "zero",
+      "network": "sepolia",
+      "codeVersion": "190e0517cc110c6e6791054614ebc8b6435c541d",
+      "depthError": false,
+      "hcu": {
+        "depthHcu": "4138128",
+        "totalHcu": "7931448",
+        "depthLimit": "5000000",
+        "totalLimit": "20000000",
+        "meteredOperations": 59,
+        "meterAddress": "0xa10998783c8CF88D886Bc30307e631D6686F0A22",
+        "implementation": "0xCd9dC3DD488d8f1bB846A6966D20ecdC507Ed79E",
+        "version": "HCULimit v0.5.0",
+        "source": "Sepolia transaction VM replay, HCULimit transient writes"
+      },
+      "transaction": {
+        "txHash": "0xd4d3515763c2e281f1ccd94b8683b78b549ccfc941fa1f194dabefeef957971a",
+        "nonce": 151,
+        "status": 1,
+        "blockNumber": 12260085,
+        "gasUsed": "4850152",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796260164,
+        "contractAddress": null,
+        "gasPrice": "13"
+      },
+      "txHash": "0xd4d3515763c2e281f1ccd94b8683b78b549ccfc941fa1f194dabefeef957971a",
+      "blockNumber": 12260085,
+      "gasUsed": "4850152",
+      "blockGasLimit": "200000000"
+    },
+    {
+      "path": "4→1 deleverage",
+      "case": "positive",
+      "network": "sepolia",
+      "codeVersion": "190e0517cc110c6e6791054614ebc8b6435c541d",
+      "depthError": false,
+      "hcu": {
+        "depthHcu": "3873128",
+        "totalHcu": "7666480",
+        "depthLimit": "5000000",
+        "totalLimit": "20000000",
+        "meteredOperations": 59,
+        "meterAddress": "0xa10998783c8CF88D886Bc30307e631D6686F0A22",
+        "implementation": "0xCd9dC3DD488d8f1bB846A6966D20ecdC507Ed79E",
+        "version": "HCULimit v0.5.0",
+        "source": "Sepolia transaction VM replay, HCULimit transient writes"
+      },
+      "transaction": {
+        "txHash": "0xe60914712a487ee1d4edfa22df4bef85c11a0274edc8ca94cfe45517053900bf",
+        "nonce": 157,
+        "status": 1,
+        "blockNumber": 12260105,
+        "gasUsed": "4846658",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796260404,
+        "contractAddress": null,
+        "gasPrice": "14"
+      },
+      "txHash": "0xe60914712a487ee1d4edfa22df4bef85c11a0274edc8ca94cfe45517053900bf",
+      "blockNumber": 12260105,
+      "gasUsed": "4846658",
+      "blockGasLimit": "200000000"
+    },
+    {
+      "path": "4→1 deleverage",
+      "case": "zero",
+      "network": "sepolia",
+      "codeVersion": "190e0517cc110c6e6791054614ebc8b6435c541d",
+      "depthError": false,
+      "hcu": {
+        "depthHcu": "3873128",
+        "totalHcu": "7666480",
+        "depthLimit": "5000000",
+        "totalLimit": "20000000",
+        "meteredOperations": 59,
+        "meterAddress": "0xa10998783c8CF88D886Bc30307e631D6686F0A22",
+        "implementation": "0xCd9dC3DD488d8f1bB846A6966D20ecdC507Ed79E",
+        "version": "HCULimit v0.5.0",
+        "source": "Sepolia transaction VM replay, HCULimit transient writes"
+      },
+      "transaction": {
+        "txHash": "0x83d5f6dcd258efaa75499647456741f918ed2719eb3d11041b5cc8f61d7d996d",
+        "nonce": 158,
+        "status": 1,
+        "blockNumber": 12260108,
+        "gasUsed": "4846658",
+        "blockGasLimit": "199804689",
+        "timestamp": 1796260440,
+        "contractAddress": null,
+        "gasPrice": "13"
+      },
+      "txHash": "0x83d5f6dcd258efaa75499647456741f918ed2719eb3d11041b5cc8f61d7d996d",
+      "blockNumber": 12260108,
+      "gasUsed": "4846658",
+      "blockGasLimit": "199804689"
+    },
+    {
+      "path": "finalizeLiquidation",
+      "case": "zero",
+      "network": "sepolia",
+      "codeVersion": "190e0517cc110c6e6791054614ebc8b6435c541d",
+      "depthError": false,
+      "transaction": {
+        "txHash": "0xccb6ff1ca43c50369b68544c0406c786ec95feee80ad16268a2d0d33eb494e9c",
+        "nonce": 170,
+        "status": 1,
+        "blockNumber": 12260184,
+        "gasUsed": "4126779",
+        "blockGasLimit": "199999809",
+        "timestamp": 1796261496,
+        "contractAddress": null,
+        "gasPrice": "17"
+      },
+      "txHash": "0xccb6ff1ca43c50369b68544c0406c786ec95feee80ad16268a2d0d33eb494e9c",
+      "blockNumber": 12260184,
+      "gasUsed": "4126779",
+      "blockGasLimit": "199999809",
+      "hcu": {
+        "depthHcu": "3884000",
+        "totalHcu": "7416160",
+        "depthLimit": "5000000",
+        "totalLimit": "20000000",
+        "meteredOperations": 39,
+        "meterAddress": "0xa10998783c8CF88D886Bc30307e631D6686F0A22",
+        "implementation": "0xCd9dC3DD488d8f1bB846A6966D20ecdC507Ed79E",
+        "version": "HCULimit v0.5.0",
+        "source": "Sepolia transaction VM replay, HCULimit transient writes"
+      },
+      "traceRecovery": {
+        "originalError": "Sepolia RPC does not support this trace method",
+        "status": "recovered"
+      }
+    },
+    {
+      "path": "finalizeLiquidation",
+      "case": "positive",
+      "network": "sepolia",
+      "codeVersion": "190e0517cc110c6e6791054614ebc8b6435c541d",
+      "depthError": false,
+      "hcu": {
+        "depthHcu": "3884000",
+        "totalHcu": "7416160",
+        "depthLimit": "5000000",
+        "totalLimit": "20000000",
+        "meteredOperations": 39,
+        "meterAddress": "0xa10998783c8CF88D886Bc30307e631D6686F0A22",
+        "implementation": "0xCd9dC3DD488d8f1bB846A6966D20ecdC507Ed79E",
+        "version": "HCULimit v0.5.0",
+        "source": "Sepolia transaction VM replay, HCULimit transient writes"
+      },
+      "transaction": {
+        "txHash": "0xa2160eff37967c73272af1077807293dc60b0163cb51eaf4751187664f9e4da6",
+        "nonce": 175,
+        "status": 1,
+        "blockNumber": 12260214,
+        "gasUsed": "4126779",
+        "blockGasLimit": "200000000",
+        "timestamp": 1796261904,
+        "contractAddress": null,
+        "gasPrice": "12"
+      },
+      "txHash": "0xa2160eff37967c73272af1077807293dc60b0163cb51eaf4751187664f9e4da6",
+      "blockNumber": 12260214,
+      "gasUsed": "4126779",
+      "blockGasLimit": "200000000"
+    }
+  ],
+  "acceptance": {
+    "gate": {
+      "status": "passed",
+      "samples": 8,
+      "gasPlanningLimit": "30000000"
+    },
+    "vaultMintBurn": {
+      "status": "passed",
+      "results": [
+        {
+          "action": "deposit",
+          "variant": "positive",
+          "txHash": "0x90cc3ea6f16df5dd60badf081d53e4d77cf2689b9b811d41f561b4e0a9ae1d3d",
+          "actualAmountsVerified": true,
+          "unauthorizedRejected": true
+        },
+        {
+          "action": "deposit",
+          "variant": "zero",
+          "txHash": "0xb9411eb247622c3c62e331d2efdaa0a301ddd0425420c9d29e832b2c5c31f1c0",
+          "actualAmountsVerified": true,
+          "unauthorizedRejected": true
+        },
+        {
+          "action": "redeem",
+          "variant": "positive",
+          "txHash": "0x599303836030758114e7d37b729f9df55351f8b7b62d2fbb3df679e2f53700db",
+          "actualAmountsVerified": true,
+          "unauthorizedRejected": true
+        },
+        {
+          "action": "redeem",
+          "variant": "zero",
+          "txHash": "0xd5947bcefa57463aba16bb55585b157064fedfc0cc3542261b9a71255c14f759",
+          "actualAmountsVerified": true,
+          "unauthorizedRejected": true
+        }
+      ],
+      "poolAcl": [
+        {
+          "action": "mint",
+          "variant": "positive",
+          "txHash": "0x0ef2ddb51828196b0f38e2dfa4bbdb2bec52bdad7a6cb00b5ae427284564d4e7",
+          "transientHandoffVerified": true
+        },
+        {
+          "action": "mint",
+          "variant": "zero",
+          "txHash": "0x02e842756f08ee89236d32960feb21de96aee04450d5f9e14b7310d89e2e41bc",
+          "transientHandoffVerified": true
+        },
+        {
+          "action": "burn",
+          "variant": "positive",
+          "txHash": "0x14ed6de75bc08619862dcbe4a48efb860ddc3764e5fe53277a2c9b09460ac65b",
+          "transientHandoffVerified": true
+        },
+        {
+          "action": "burn",
+          "variant": "zero",
+          "txHash": "0xd4d3515763c2e281f1ccd94b8683b78b549ccfc941fa1f194dabefeef957971a",
+          "transientHandoffVerified": true
+        }
+      ],
+      "walletRoundTripVerified": true,
+      "poolTransfersVerified": true
+    },
+    "interestLiquidation": {
+      "status": "passed",
+      "rateBps": "45",
+      "index": "100",
+      "initialRequestTx": "0x6ccccb2b255bb553396e3bf05beb7b4d1e375afa6487ebfa97626e6c53c93441",
+      "polls": [
+        {
+          "txHash": "0x220563c7ea88252090a362384b58b3e1bcc6a22a78abfad6d93249fb3cac00e6",
+          "blockNumber": 12260271,
+          "timestamp": 1796262672,
+          "unhealthy": false
+        },
+        {
+          "txHash": "0xbf0c4b7419c5ba2a3fd711595231c1192b0d502f4b981cf635d5ff3f32299782",
+          "blockNumber": 12260290,
+          "timestamp": 1796262972,
+          "unhealthy": false
+        },
+        {
+          "txHash": "0xc6f25cfae6c7a4698e93bc7d2e8b7021d0517d3eb98521c08d55d7d7a0098734",
+          "blockNumber": 12260312,
+          "timestamp": 1796263284,
+          "unhealthy": true
+        },
+        {
+          "txHash": "0xbf13a41b9f1ec02102e0058f1688774bb6da1ba2307c809b52f71e15289ebef4",
+          "blockNumber": 12260324,
+          "timestamp": 1796263452,
+          "unhealthy": true
+        }
+      ],
+      "finalizations": [
+        {
+          "variant": "positive",
+          "requestTx": "0xbf13a41b9f1ec02102e0058f1688774bb6da1ba2307c809b52f71e15289ebef4",
+          "txHash": "0x8c268ae01443970a262362b72b1993ac5f111f6e5ac34fa4ecb653c0ab564de3",
+          "recomputed": true
+        }
+      ]
+    },
+    "keeper": {
+      "status": "passed",
+      "sharedSigner": "0x95bBaa8a8516228e9Cb808d4BCE12aAa9FE2fcbf",
+      "normalModeStartupValidated": true,
+      "checks": [
+        {
+          "demoBorrower": false,
+          "outcome": {
+            "markets": [
+              {
+                "market": "m0",
+                "pool": "0xc07b496f7bF06C0E179cd7bD02163756ac9E2636",
+                "rateEpoch": "0x7EF866826c414b7eFf4C132D2AbB508E95cD0dF1",
+                "liquidations": [],
+                "epoch": {
+                  "closed": false,
+                  "epoch": "0"
+                }
+              },
+              {
+                "market": "m1",
+                "pool": "0xa478641aBb087b0fC46fEA2CaCe19d3Cbe965A3B",
+                "rateEpoch": "0x0c7E8eA1C1d6e0c479fbe8f77340c61FCF05ad29",
+                "liquidations": [],
+                "epoch": {
+                  "closed": false,
+                  "epoch": "0"
+                }
+              },
+              {
+                "market": "m2",
+                "pool": "0x5325029112aB68553d36d6fFf98e4386DF947879",
+                "rateEpoch": "0xFf7dd9B796010eA03C7DF1c4dBC578Ae014C0857",
+                "liquidations": [],
+                "epoch": {
+                  "closed": false,
+                  "epoch": "0"
+                }
+              }
+            ],
+            "failed": false
+          }
+        },
+        {
+          "demoBorrower": true,
+          "outcome": {
+            "markets": [
+              {
+                "market": "m0",
+                "pool": "0xc07b496f7bF06C0E179cd7bD02163756ac9E2636",
+                "rateEpoch": "0x7EF866826c414b7eFf4C132D2AbB508E95cD0dF1",
+                "liquidations": [],
+                "epoch": {
+                  "closed": false,
+                  "epoch": "0"
+                }
+              },
+              {
+                "market": "m1",
+                "pool": "0xa478641aBb087b0fC46fEA2CaCe19d3Cbe965A3B",
+                "rateEpoch": "0x0c7E8eA1C1d6e0c479fbe8f77340c61FCF05ad29",
+                "liquidations": [],
+                "epoch": {
+                  "closed": false,
+                  "epoch": "0"
+                }
+              },
+              {
+                "market": "m2",
+                "pool": "0x5325029112aB68553d36d6fFf98e4386DF947879",
+                "rateEpoch": "0xFf7dd9B796010eA03C7DF1c4dBC578Ae014C0857",
+                "liquidations": [
+                  {
+                    "borrower": "0x95bBaa8a8516228e9Cb808d4BCE12aAa9FE2fcbf",
+                    "unhealthy": false,
+                    "requestTx": "0x4a0b81d1ba3af7a6cd33cd41cfc3fe874e93dd54c9928012f1bf3610646d9e4a",
+                    "requestId": "0xf4a657c46701a71508b648fe6e84dd815e53cfdd6bff0000000000aa36a70000"
+                  }
+                ],
+                "epoch": {
+                  "closed": false,
+                  "epoch": "0"
+                }
+              }
+            ],
+            "failed": false
+          }
+        }
+      ]
+    },
+    "setupHistory": [
+      {
+        "status": "no-go",
+        "reason": "deployPool Sepolia estimate 28247244 approaches planning limit 30000000"
+      }
+    ],
+    "existingPositions": {
+      "status": "passed",
+      "blockNumber": 12260345
+    },
+    "gateHistory": [
+      {
+        "status": "no-go",
+        "reason": "Expected values to be strictly equal:\n+ actual - expected\n\n+ '0x5325029112aB68553d36d6fFf98e4386DF947879'\n- '0x0000000000000000000000000000000000000000'\n",
+        "stage": "resume preflight",
+        "broadcast": false,
+        "recovery": "Reconciled all 13 confirmed receipts and corrected the binding assertion for an existing pool"
+      },
+      {
+        "status": "no-go",
+        "reason": "Missing Sepolia trace result (no RPC error)"
+      },
+      {
+        "status": "no-go",
+        "reason": "Sepolia RPC does not support this trace method"
+      },
+      {
+        "status": "no-go",
+        "reason": "execution reverted (unknown custom error) | execution reverted | 0x9bc4b632b4d163891e594717853d93d34dcb8f4747e0497145ff0000000000aa36a70000"
+      }
+    ],
+    "gateInterestFixture": {
+      "status": "passed",
+      "rateBps": "45",
+      "index": "100",
+      "initialRequestTx": "0x7b6b9affba19777944abaf5e8a9f5d32105ed64b52512b0611f13962f99086eb",
+      "polls": [
+        {
+          "txHash": "0x9568c8ac58387813a2ee32da6bc8e218518cf2d159adef7684b21743eadae98c",
+          "blockNumber": 12260142,
+          "timestamp": 1796260884,
+          "unhealthy": false
+        },
+        {
+          "txHash": "0xc8ffce4e728e240b6b74ff911df5e3fa4ff11f79ca36609f692dcdb9f6b8c7e3",
+          "blockNumber": 12260163,
+          "timestamp": 1796261172,
+          "unhealthy": false
+        },
+        {
+          "txHash": "0xe0a99987f81de513ce26b1c8b47cf8c4ee13d1af1a4fb689fcabcb13f09de738",
+          "blockNumber": 12260182,
+          "timestamp": 1796261472,
+          "unhealthy": true
+        },
+        {
+          "txHash": "0x08682706084951d93a0b5e3b2b26fe3372cdd8238e039a4b23f6f440fa47c0e8",
+          "blockNumber": 12260198,
+          "timestamp": 1796261688,
+          "unhealthy": true
+        },
+        {
+          "txHash": "0x39a9b7304c8d7191a47b04021229c3e227b62ba20410e4c0f766d9a2821285e6",
+          "blockNumber": 12260210,
+          "timestamp": 1796261856,
+          "unhealthy": true
+        }
+      ],
+      "finalizations": [
+        {
+          "variant": "zero",
+          "requestTx": "0xe0a99987f81de513ce26b1c8b47cf8c4ee13d1af1a4fb689fcabcb13f09de738",
+          "txHash": "0xccb6ff1ca43c50369b68544c0406c786ec95feee80ad16268a2d0d33eb494e9c",
+          "recomputed": true
+        },
+        {
+          "variant": "positive",
+          "requestTx": "0x39a9b7304c8d7191a47b04021229c3e227b62ba20410e4c0f766d9a2821285e6",
+          "txHash": "0xa2160eff37967c73272af1077807293dc60b0163cb51eaf4751187664f9e4da6",
+          "recomputed": true
+        }
+      ],
+      "requestSamples": [
+        {
+          "txHash": "0xe0a99987f81de513ce26b1c8b47cf8c4ee13d1af1a4fb689fcabcb13f09de738",
+          "blockNumber": 12260182,
+          "gasUsed": "982318",
+          "blockGasLimit": "200000000",
+          "hcu": {
+            "depthHcu": "2162002",
+            "totalHcu": "3856130",
+            "depthLimit": "5000000",
+            "totalLimit": "20000000",
+            "meteredOperations": 22,
+            "meterAddress": "0xa10998783c8CF88D886Bc30307e631D6686F0A22",
+            "implementation": "0xCd9dC3DD488d8f1bB846A6966D20ecdC507Ed79E",
+            "version": "HCULimit v0.5.0",
+            "source": "Sepolia transaction VM replay, HCULimit transient writes"
+          }
+        },
+        {
+          "txHash": "0x39a9b7304c8d7191a47b04021229c3e227b62ba20410e4c0f766d9a2821285e6",
+          "blockNumber": 12260210,
+          "gasUsed": "982318",
+          "blockGasLimit": "199999809",
+          "hcu": {
+            "depthHcu": "2162002",
+            "totalHcu": "3856130",
+            "depthLimit": "5000000",
+            "totalLimit": "20000000",
+            "meteredOperations": 22,
+            "meterAddress": "0xa10998783c8CF88D886Bc30307e631D6686F0A22",
+            "implementation": "0xCd9dC3DD488d8f1bB846A6966D20ecdC507Ed79E",
+            "version": "HCULimit v0.5.0",
+            "source": "Sepolia transaction VM replay, HCULimit transient writes"
+          }
+        }
+      ]
+    },
+    "gateAttempts": [
+      {
+        "path": "finalizeLiquidation",
+        "case": "positive",
+        "network": "sepolia",
+        "codeVersion": "190e0517cc110c6e6791054614ebc8b6435c541d",
+        "depthError": null,
+        "error": "execution reverted (unknown custom error) | execution reverted | 0x9bc4b632b4d163891e594717853d93d34dcb8f4747e0497145ff0000000000aa36a70000"
+      }
+    ],
+    "interestHistory": [
+      {
+        "status": "failed",
+        "reason": "missing revert data | block not found: 0xbb13d9"
+      }
+    ],
+    "demoPosition": {
+      "status": "restored",
+      "blockNumber": 12260341
+    },
+    "frontendAddresses": {
+      "status": "updated"
+    }
+  },
+  "preflight": {
+    "blockNumber": 12260024,
+    "keepers": [
+      "0x95bBaa8a8516228e9Cb808d4BCE12aAa9FE2fcbf",
+      "0x95bBaa8a8516228e9Cb808d4BCE12aAa9FE2fcbf"
+    ],
+    "existingPositionsMatched": true
+  },
+  "codeVersion": "190e0517cc110c6e6791054614ebc8b6435c541d"
+}

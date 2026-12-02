@@ -1,0 +1,36 @@
+{
+  "m0": [
+    "0x6dd88cf999605f65e42ea4ade55b9ea5dea50bfe77ff0000000000aa36a70500",
+    "0xc231d4ca0458b5d52eab32593d87852c0e66595478ff0000000000aa36a70500",
+    "0xfbfbd683c86279304e874fbbfd13e6cc4baf659bceff0000000000aa36a70500"
+  ],
+  "transactions": {
+    "Deploy RateEpoch M1": "0x137339f998a85aa3ceb2d294271845f818443623b9fa92d55ade2c5c03cbb8a9",
+    "Deploy LendingPool M1": "0xa91b9330ea4b7667af1ac16eb0d8c2035dd0d153a838b41fbf4baa6bac8f1c68",
+    "Wrap 0.005 ETH into WETH": "0x8f0baf97bf2a6ace4de254174183aa0b8dd0bd65e1357f5f3df640e4c62d34b3",
+    "Approve WETH wrapper": "0xde512a79e5bc435abf4fc4ab9a7ebcbeca629cd2284f01f6e2ffd7dfa7b8b697",
+    "Wrap 0.005 WETH into cWETH": "0x9e4267e88111de21215c1aed4f9e75a9c166f5abbe3953fc634e1134fd713dd5",
+    "Approve M1 as cWETH operator": "0x8f831597e88a88d5243946f4dd751335298e9562f9564e8aaceee43f830971cf",
+    "Deposit 0.005 cWETH liquidity": "0x0550cf678b1f3e33acdd1ea6cd9690eccf2dc1a3c6f4c22fc43d3e110f9c5d97",
+    "Approve M1 as cUSDC operator": "0x4f30bd2c29489e6691d572e1d092e1da85521d9ec52b1418d182df3612a9989d",
+    "Deposit 2 cUSDC collateral": "0x9de6542fbbaa5499d7d00a1281c644d9032e94f58fe702794df5abd4e3948799",
+    "Borrow cWETH": "0x41d68956103558efbe05e193aeae2a6332cbed3219428580859889fabbcbe886"
+  },
+  "m0Pool": [
+    "80",
+    "0x50344D5f5530E38403858f71E33dd64C7356a629",
+    "0x7EF866826c414b7eFf4C132D2AbB508E95cD0dF1",
+    "0x9e72244B0D7976740C616D46c17B86E4C3E48E6c",
+    "0xce793198Cc9Cb46D60EFd2c899Ff6c1aaD270103",
+    "0xceb332c4ca56f7c7b64726a768c920d83af5665b49ff0000000000aa36a70500"
+  ],
+  "rateEpochM1": "0x0c7E8eA1C1d6e0c479fbe8f77340c61FCF05ad29",
+  "lendingPoolM1": "0xe0788Ff337A8e0EbA2F567a55AEf74D5A21FbeEf",
+  "borrowPrice": "166714000000",
+  "borrowAmount": "479",
+  "verified": {
+    "liquidity": "5000",
+    "collateral": "2000000",
+    "debt": "479"
+  }
+}

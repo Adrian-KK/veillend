@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+cache/
+artifacts/
+typechain-types/
+coverage/
+coverage.json
+.DS_Store
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+fhevmTemp/

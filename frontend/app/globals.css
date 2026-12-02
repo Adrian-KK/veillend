@@ -1,0 +1,33 @@
+:root {
+  color-scheme: dark;
+  --background: #0d0b1e;
+  --panel: #171429;
+  --line: #343049;
+  --text: #f4f2fc;
+  --muted: #b3aec7;
+  --teal: #2dd4bf;
+  --amber: #f59e0b;
+  --mono: "Cascadia Mono", "SFMono-Regular", Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--background); color: var(--text); font: 15px/1.5 "Segoe UI", system-ui, sans-serif; }
+h1, h2, h3, p, dl, dd { margin: 0; }
+button, input { font: inherit; }
+code { font-family: var(--mono); }
+button {
+  border: 1px solid #4a455e;
+  border-radius: 6px;
+  padding: .57rem .8rem;
+  background: #201c34;
+  color: var(--text);
+  cursor: pointer;
+  font-size: .875rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+button:hover:not(:disabled) { border-color: var(--teal); }
+button:disabled { cursor: not-allowed; opacity: .62; }
+:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+[data-tone="error"] { color: var(--amber); }
+[data-tone="success"] { color: var(--teal); }

@@ -9,6 +9,7 @@ export const m2LeveragePoolAbi = abis.M2LeveragePool as Abi;
 export const yieldVaultAbi = abis.MockYieldVault as Abi;
 export const confidentialTokenAbi = abis.ConfidentialToken as Abi;
 export const erc20Abi = abis.MockERC20 as Abi;
+export const wethAbi = abis.WETH9 as Abi; // canonical WETH9: deposit() payable, withdraw(uint256), ERC20 reads
 export const priceFeedAbi = abis.MockPriceFeed as Abi; // latestPrice()/decimals() — shared with OracleAdapter
 export const rateEpochAbi = abis.RateEpoch as Abi;
 

@@ -343,13 +343,13 @@ function WalletWorkspace({ market, account, wrongNetwork, publicClient, shareInd
     const report = (message: string, tone?: Status["tone"]) => {
       setStatuses((current) => ({ ...current, [label]: { message, tone, hashes: [...hashes] } }));
     };
-    const send: Send = async (step, address, abi, functionName, args, onSubmitted) => {
+    const send: Send = async (step, address, abi, functionName, args, onSubmitted, value) => {
       if (await signer.getChainId() !== addresses.chainId || !(await signer.getAddresses())
         .some((candidate) => getAddress(candidate) === getAddress(account))) {
         throw new Error("The connected wallet or network changed.");
       }
       report(`${step} · Confirm in wallet`);
-      const hash = await signer.writeContract({ address, abi, functionName, args, account, chain: signer.chain });
+      const hash = await signer.writeContract({ address, abi, functionName, args, account, chain: signer.chain, value });
       hashes.push({ label: step, hash });
       report(`${step} · Waiting for confirmation…`);
       onSubmitted?.(hash);

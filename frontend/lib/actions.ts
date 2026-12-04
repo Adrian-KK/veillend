@@ -5,7 +5,8 @@ import {
 } from "viem";
 import {
   addresses, collateralSymbol, collateralTokenAddress, confidentialTokenAbi, CONFIDENTIAL_DECIMALS,
-  debtSymbol, debtTokenAddress, erc20Abi, lendingPoolAbi, m2LeveragePoolAbi, type Asset, type Market,
+  debtSymbol, debtTokenAddress, erc20Abi, lendingPoolAbi, m2LeveragePoolAbi, wethAbi,
+  type Asset, type Market,
 } from "./contracts";
 import type { Fhevm } from "./fhevm";
 
@@ -22,6 +23,7 @@ type PoolMethod = "depositCollateral" | "withdrawCollateral" | "borrow" | "repay
 export type Action =
   | { kind: "pool"; label: string; unit: string; method: PoolMethod; operator?: Address }
   | { kind: "wrap" | "unwrap"; label: string; unit: string; asset: Asset }
+  | { kind: "wrapETH"; label: string; unit: string }
   | { kind: "leverage"; label: string; unit: string }
   | { kind: "deleverage"; label: string; unit: string };
 
@@ -53,6 +55,7 @@ export function marketActionGroups(market: Market): ActionGroup[] {
   }
   return [
     { title: "Wrap & unwrap", actions: [
+      { kind: "wrapETH", label: "Wrap ETH", unit: "ETH" },
       { kind: "wrap", label: "Wrap WETH", unit: "WETH", asset: "WETH" },
       { kind: "wrap", label: "Wrap USDC", unit: "USDC", asset: "USDC" },
       { kind: "unwrap", label: "Unwrap cWETH", unit: "cWETH", asset: "WETH" },
@@ -74,9 +77,11 @@ export function marketPositionFields(market: Market): PositionField[] {
   ];
 }
 
+// `value` (wei) is only supplied for payable calls — currently just the Wrap ETH
+// deposit(); every other path omits it and behaves exactly as before.
 export type Send = (
   label: string, address: Address, abi: Abi, functionName: string, args: readonly unknown[],
-  onSubmitted?: (hash: Hash) => void,
+  onSubmitted?: (hash: Hash) => void, value?: bigint,
 ) => Promise<TransactionReceipt>;
 
 type ActionContext = {
@@ -107,6 +112,15 @@ export async function executeAction(action: Action, input: string, context: Acti
   const pendingHash = savedHash && isHash(savedHash) ? savedHash : undefined;
   if (resume && !pendingHash) throw new Error("No pending unwrap was found for this wallet.");
   if (pendingHash && !resume) throw new Error("Resume the pending unwrap before starting another.");
+
+  // Wrap ETH calls the canonical WETH9 deposit() directly, forwarding the ETH as
+  // msg.value. It's an 18-decimal native amount (not a 6-decimal confidential
+  // one) and needs no approve, so it's handled before the shared parse below.
+  if (action.kind === "wrapETH") {
+    const value = parseEthAmount(input);
+    await send("Wrap", addresses.weth, wethAbi, "deposit", [], undefined, value);
+    return "Wrap confirmed.";
+  }
 
   let amount = BigInt(0);
   if (!resume) amount = parseAmount(input);
@@ -209,6 +223,20 @@ export function parseAmount(input: string): bigint {
   }
   const amount = parseUnits(input.trim(), CONFIDENTIAL_DECIMALS);
   if (amount <= 0 || amount > BigInt("18446744073709551615")) {
+    throw new Error("Amount is outside the supported range.");
+  }
+  return amount;
+}
+
+// Wrap ETH takes a native-ETH amount in the same visual format as the other
+// forms (positive, up to 6 decimal places) but scales it to wei (18 decimals)
+// for the payable deposit(). The upper bound is a fat-finger rail for the demo.
+export function parseEthAmount(input: string): bigint {
+  if (!/^(?:\d+(?:\.\d{0,6})?|\.\d{1,6})$/.test(input.trim())) {
+    throw new Error("Enter a positive amount with up to 6 decimal places.");
+  }
+  const amount = parseUnits(input.trim(), 18);
+  if (amount <= 0 || amount > parseUnits("1000000", 18)) {
     throw new Error("Amount is outside the supported range.");
   }
   return amount;
